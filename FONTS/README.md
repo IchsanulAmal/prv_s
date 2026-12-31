@@ -4,7 +4,7 @@
 
 **METADATA_INDEXED / LICENSE_UNVERIFIED / BINARIES_NOT_STORED**
 
-The MotionEditz archive is recorded as a reference source for typography discovery. Metadata for all 126 TTF/OTF files has been extracted from the user-provided ZIP and committed to `FONT_INDEX.csv`. The font binaries themselves are not stored in this repository. Records are marked `metadata_only_license_pending`; permission fields remain `unknown`, and `file_path` is blank. AI assistants may search the indexed family/style metadata, but must not claim the font files are available from this repository.
+The MotionEditz archive is recorded as a reference source for typography discovery. Metadata for all 126 TTF/OTF files has been extracted from the user-provided ZIP and committed to `FONT_INDEX.csv`. The font binaries themselves are not stored in this repository. Records are marked `metadata_only_license_pending`; permission fields remain `unknown`, and `file_path` is blank. AI assistants may search, compare, and recommend the indexed family/style metadata for creative and commercial-project planning, with rights caveats where needed. Do not claim the font files are available from this repository.
 
 ## Archive source and intake facts
 
@@ -25,6 +25,10 @@ The MotionEditz archive is recorded as a reference source for typography discove
 - Searching the 126 extracted family/style metadata records in `FONT_INDEX.csv`.
 - Searching other user-authorized repositories and authoritative official sources when the local index has no suitable or sufficiently verified candidate.
 - Comparing candidates for visual fit, language coverage, software compatibility, and documented rights.
+
+## Recommendation policy
+
+All 126 font records remain available for AI discovery and creative recommendations, including recommendations for commercial-project planning. A Pending status is not an automatic recommendation ban; disclose that exact-file rights are unverified and let the user decide or seek permission before final publication. Never describe a Pending font as commercially cleared.
 
 ## What is not cleared
 

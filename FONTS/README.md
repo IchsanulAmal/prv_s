@@ -26,3 +26,10 @@ Initial technical inventory:
 - Font metadata embedding flags are technical hints only and do not establish the license.
 
 **Disposition:** archive inventoried, but font binaries have not been copied into this repository. The files remain `license_pending` until the exact license and source for each family/version are established. Do not publish or redistribute these binaries based only on the archive title or download availability.
+
+
+### Source information supplied by the user
+- Download page: https://motioneditz.com/fonts-pack-for-designers
+- Download method confirmed by the user: downloaded using the page's own download button.
+- This records the stated origin of the archive; it does not by itself establish the license terms or redistribution rights for each font.
+- Per-font license and provenance verification remains pending. Keep all 126 font binaries out of the public repository until permission to redistribute each file is established.

@@ -4,7 +4,7 @@ A repository-first creative reference library for **sound effects (SFX)** and **
 
 ## Asset rights gate
 
-Before using any asset in a public, client, advertising, or monetized video, check [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv) and follow [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md). Only Approved or Approved-with-conditions assets may be selected, with all conditions followed. Pending assets are not cleared for public production; Restricted assets have limited permissions. This is a precautionary status, not a finding that an asset is illegal.
+Check [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv) and [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md) before selecting assets. Pending assets are still available for AI search, audition, creative-reference use, and recommendations; their rights must be disclosed as unverified. The 94 TikTok-extracted SFX clips are intentionally retained and available for AI discovery/recommendation at the user's request. If one is proposed for public, client, advertising, or monetized publication, explain the rights uncertainty and obtain the user's informed decision or permission evidence. Pending is not a finding that an asset is illegal or a claim that it is cleared.
 
 ## Collections and current readiness
 

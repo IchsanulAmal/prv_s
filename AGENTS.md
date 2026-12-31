@@ -12,11 +12,11 @@ This repository is the primary source of truth for the user's reusable sound-eff
 
 ## Asset rights gate
 - Before selecting assets, check `ASSET_RIGHTS_REGISTER.csv` and follow `ASSET_RIGHTS_POLICY.md`.
-- `Pending` assets remain searchable and may be auditioned, described when actually inspected, compared, and recommended as creative references. The 94 TikTok-extracted SFX clips must remain available to AI discovery/recommendation as requested by the user.
+- `Pending` assets remain searchable and may be auditioned, described when actually inspected, compared, and recommended as creative references. The 94 TikTok-extracted SFX clips and all 126 font metadata records must remain available for AI discovery/recommendation as requested by the user.
 - Clearly disclose unverified rights whenever recommending a Pending asset. Do not describe it as royalty-free, copyright-free, licensed, or commercially cleared.
-- If a Pending asset is proposed for a public, client, advertising, or monetized deliverable, explain the rights uncertainty and obtain the user's informed decision or permission evidence; never silently claim it is cleared. `Restricted` assets may be used only within documented permissions; never redistribute prohibited source files.
+- If a Pending SFX or font is proposed for a public, client, advertising, or monetized deliverable, explain the rights uncertainty and obtain the user's informed decision or permission evidence; never silently claim it is cleared. `Restricted` assets may be used only within documented permissions; never redistribute prohibited source files.
 - Distinguish use of a font in rendered video from redistribution of the font binary. Never infer rights from free download availability, filename, metadata alone, or a family-level license.
-- If no cleared suitable asset exists, explain the gap and use a verified alternative; do not silently use a pending asset.
+- Pending SFX and font records remain eligible for creative discovery, comparison, and recommendation. Disclose rights uncertainty and never claim they are cleared.
 
 ## General priority
 - Search and evaluate this repository first for both sound effects and typography references.

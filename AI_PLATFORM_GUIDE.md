@@ -23,3 +23,8 @@ For tools that do not automatically read one of the files above, open this repos
 ## Access to private audio
 
 Repository text access does not guarantee binary WAV playback. The AI tool must have permission to read the private repository and a supported way to retrieve the WAV bytes to listen to or process audio. Never make the repository public to work around access limitations.
+
+
+## Visual-to-audio matching and fallback policy
+
+All supported assistants should follow the matching workflow in [AGENTS.md](AGENTS.md) when selecting sound effects for generated video or motion. The `prv_s` repository is always the first source. The assistant should inspect the visual action and timing, then make up to three meaningfully different matching passes (literal action, acoustic character, and edit/timing role). Only after those attempts fail should it search other authorized repositories or reputable external sound libraries. External assets must be accompanied by source and license/attribution information where available. Never silently use an unrelated sound or assume an asset is commercially reusable.

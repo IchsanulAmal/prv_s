@@ -42,3 +42,13 @@ The collection can be used now for inventory lookup, manual audition, and produc
 **SOUND: OPERATIONAL / INVENTORY-READY; SEMANTIC CATALOG PENDING AUDITION; LICENSING / PROVENANCE REVIEW PENDING.**
 
 **FONTS: CATALOG SCAFFOLD READY; FONT FILES AND PER-FONT LICENSE REVIEW PENDING.**
+
+
+## Font collection — current intake status
+- Reference mode: **REFERENCE_ACTIVE / LICENSE_UNVERIFIED**.
+- MotionEditz archive: 126 TTF/OTF files inventoried from the user-confirmed download page.
+- The ZIP contained no standalone license/readme/attribution document.
+- Font binaries are not stored in this repository.
+- Catalog/reference discovery is enabled; installation, commercial use, embedding, modification, and redistribution rights are not established.
+- Do not claim local availability or render verification for archive fonts.
+- Do not add any archive font binary unless its exact license authorizes redistribution in this repository.

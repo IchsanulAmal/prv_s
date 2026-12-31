@@ -1,13 +1,13 @@
 # prv_s — Creative Asset Library
 
-A curated library of reusable sound effects and typography assets for video, motion graphics, and related creative projects.
+A curated reference library of sound effects and typography assets for video, motion graphics, and related creative projects.
 
 ## Collections and readiness
 
 - **Sound effects:** 94 WAV files, operational for inventory lookup and manual audition. Semantic catalog and licensing/provenance review remain pending.
-- **Fonts and typography:** collection structure and metadata index are being established. Font files will be added only after redistribution rights are checked.
+- **Fonts and typography:** reference-active. The MotionEditz archive's 126 font files were inventoried, but the binaries are not stored in this repository and license rights remain unverified.
 
-The repository is intended to be the first-choice source for both sound-effect selection and font selection. A pending metadata or license record must never be treated as verified.
+The repository is intended to be the first-choice source for sound-effect selection and font/typography discovery. A pending or unverified record must never be treated as confirmed.
 
 ## Sound effects
 
@@ -15,21 +15,21 @@ The repository is intended to be the first-choice source for both sound-effect s
 - **Audio format:** WAV (PCM), mono, 48 kHz, 24-bit
 - **Duplicate review:** 6 duplicate copies removed; one representative retained per duplicate group.
 
-[Listen to the combined preview (MP3)](SFX_Preview_All.mp3). All individual WAV files are in [WAV/](WAV/), numbered from `SFX_001.wav` to `SFX_094.wav`.
+[Listen to the combined preview (MP3)](SFX_Preview_All.mp3). Individual WAV files are in [WAV/](WAV/), numbered from `SFX_001.wav` to `SFX_094.wav`.
 
 See [SFX_INDEX.csv](SFX_INDEX.csv), [SFX_METADATA.csv](SFX_METADATA.csv), [SFX_TAGS.csv](SFX_TAGS.csv), [SFX_PREVIEW_MAP.csv](SFX_PREVIEW_MAP.csv), [SFX_MATCHING_TEMPLATE.md](SFX_MATCHING_TEMPLATE.md), and [QC_REPORT.md](QC_REPORT.md). Blank or pending semantic metadata must not be guessed. Preview waveform alignment verifies technical timing only, not sound identity.
 
 ## Fonts and typography
 
-The [FONTS/](FONTS/) directory is the intended home for font files whose licenses permit redistribution in this repository. [FONT_INDEX.csv](FONT_INDEX.csv) is the machine-readable inventory and [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md) defines selection, verification, licensing, and video/motion-graphic usage rules.
+The font collection is **REFERENCE_ACTIVE / LICENSE_UNVERIFIED**. The user-provided archive was downloaded from [MotionEditz — Fonts Pack for Designers](https://motioneditz.com/fonts-pack-for-designers) using the page's download button. It contained 126 TTF/OTF files. Their binaries have not been added to this repository because no license documentation was supplied and redistribution rights have not been established.
 
-Font binaries are **not** automatically distributable just because they can be downloaded for free. Each font must have its source and license reviewed. If a license does not permit redistribution or is unclear, keep only its metadata and official source link in the index; do not commit the font file. Preserve required license and attribution documents.
+Use [FONT_INDEX.csv](FONT_INDEX.csv) for recorded metadata and [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md) for selection and rights rules. AI assistants may use confirmed catalog metadata to discover candidates and recommend typography, but must not claim that an unverified font is installed, render-tested, commercially cleared, or redistributable. Obtain font binaries from authoritative sources and check their exact terms before installation or project use.
 
-The font collection is intended to help AI assistants recommend coherent type systems for titles, subtitles, captions, lower thirds, labels, and other motion-graphic text. Selection should account for legibility, language/script coverage, hierarchy, mood, weights, and actual output size.
+The collection supports recommendations for titles, subtitles, captions, lower thirds, labels, and other motion-graphic text. Selection should account for legibility, language/script coverage, hierarchy, mood, weights, and actual output size.
 
 ## AI assistant usage
 
-AI assistants should read [AGENTS.md](AGENTS.md) and [AI_PLATFORM_GUIDE.md](AI_PLATFORM_GUIDE.md), then search this repository before external sources for both sound and fonts. Platform-specific entry points include [CHATGPT_INSTRUCTIONS.md](CHATGPT_INSTRUCTIONS.md), [CLAUDE.md](CLAUDE.md), [GEMINI.md](GEMINI.md), and the supported editor rules. Repository rules do not guarantee that every AI platform automatically loads the files; configure the project/workspace where required.
+AI assistants should read [AGENTS.md](AGENTS.md) and [AI_PLATFORM_GUIDE.md](AI_PLATFORM_GUIDE.md), then search this repository before external sources for both sound and typography. Platform-specific entry points include [CHATGPT_INSTRUCTIONS.md](CHATGPT_INSTRUCTIONS.md), [CLAUDE.md](CLAUDE.md), [GEMINI.md](GEMINI.md), and supported editor rules. Repository rules do not guarantee that every AI platform automatically loads the files; configure the project/workspace where required.
 
 ## Download and use
 
@@ -38,7 +38,7 @@ AI assistants should read [AGENTS.md](AGENTS.md) and [AI_PLATFORM_GUIDE.md](AI_P
 1. Open this repository on GitHub.
 2. Select **Code → Download ZIP**.
 3. Extract the archive.
-4. Use audio and legally distributable font files in your creative workflow.
+4. Use audio and any font files whose licenses have been verified for the intended use.
 
 ### Clone with Git
 
@@ -53,7 +53,7 @@ Access depends on the repository's current GitHub visibility and your account pe
 ```text
 prv_s/
 ├── WAV/                         # Sound effects
-├── FONTS/                       # Font files with verified redistribution permission
+├── FONTS/                       # Font rights policy and approved font files only
 ├── SFX_Preview_All.mp3
 ├── SFX_INDEX.csv
 ├── SFX_METADATA.csv
@@ -70,11 +70,11 @@ prv_s/
 
 ## Maintenance
 
-For sound additions, check duplicates and update the sound index, manifest, and preview. For font additions, verify license permissions first, preserve required license text, and update `FONT_INDEX.csv` and `FONTS/README.md`. Never overwrite original assets without approval.
+For sound additions, check duplicates and update the sound index, manifest, and preview. For fonts, record metadata and authoritative source information; verify the exact license before adding binaries. Preserve all required license and attribution documents. Never overwrite original assets without approval.
 
 ## Access and rights
 
-Repository visibility and asset licensing are separate. Public visibility allows public access to repository contents; it does not grant users permission to reuse assets beyond their applicable licenses. Consult each asset's license and attribution record.
+Repository visibility and asset licensing are separate. Public visibility does not grant users permission to reuse assets beyond applicable licenses. Consult each asset's license and attribution record.
 
 ---
 

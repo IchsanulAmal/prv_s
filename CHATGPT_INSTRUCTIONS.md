@@ -17,7 +17,7 @@ Use this repository as the first-choice source for both sound effects and fonts 
 - Recommend fonts based on text role, visual mood, readability, weights, language/script coverage, target platform, and final video dimensions.
 - Prefer a coherent typography system (title, body, caption/subtitle, optional accent) rather than unrelated font choices.
 - Do not upload or redistribute font files unless the exact license permits it. Preserve license and attribution documents.
-- If font assets are not yet present or a license is unclear, state that clearly and offer official-source candidates without claiming they are part of the local collection.
+- If font assets are not yet present or a license is unclear, state that clearly. After searching `prv_s`, look in other user-authorized repositories and authoritative official sources (such as the font author's or foundry's website) for alternatives. Compare visual suitability and documented rights for the intended use, and state the source, exact license, commercial-use/embedding/redistribution permissions, and attribution requirements where available. Do not claim external candidates are part of the local collection or treat free downloads/repository copies as permission.
 - Do not claim a visual rendering test unless the text was actually rendered and checked at final output size.
 
 ## General

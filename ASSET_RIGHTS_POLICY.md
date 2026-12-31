@@ -14,7 +14,7 @@ This register records what is known about each asset's usage rights. A technical
 
 ## Discovery, recommendation, and production gate
 1. **Pending does not mean hidden or unusable as a creative reference.** AI assistants may search, audition, describe when actually inspected, compare, and recommend Pending assets from this repository for inspiration and creative planning.
-2. **The 94 SFX clips remain available.** The user has chosen to keep the TikTok-extracted clips available for AI discovery and recommendations despite the original video links being unavailable. Preserve all clips and IDs; do not delete or replace them.
+2. **The 94 SFX clips and 126 font records remain available.** The user has chosen to keep Pending SFX and font records available for AI discovery and recommendations. Preserve all files and IDs; do not delete or replace them.
 3. When recommending a Pending asset, clearly disclose that its rights are unverified. Do not call it royalty-free, copyright-free, licensed, or commercially cleared.
 4. If a Pending SFX is proposed for a video that will be published, delivered to a client, advertised, or monetized, explain the rights uncertainty and ask the user to make an informed decision or obtain permission. Do not silently certify it as cleared.
 5. Treat **Do-not-use** assets as blocked. A **Restricted** asset may be used only for the specific use explicitly allowed in its notes; never redistribute the asset file where prohibited.

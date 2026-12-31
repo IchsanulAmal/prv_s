@@ -1,54 +1,80 @@
 # Repository QC Report — prv_s
 Date: 2027-01-01
-Scope: structure, technical metadata, and preview-to-WAV alignment for the 94-file collection.
+Scope: repository documentation, available CSV indexes, SFX technical records, preview alignment records, and font archive intake status. Binary contents were not re-downloaded and decoded during this documentation-only audit.
 
-## Passed: source WAV structure
-- 94 WAV files present, consecutively named SFX_001.wav through SFX_094.wav.
-- All 94 files decoded successfully.
-- All 94 files are mono, 48,000 Hz, PCM 24-bit.
+## 1. SFX — technical QC
+
+### Passed in the recorded prior technical validation
+- 94 WAV files, consecutively named `SFX_001.wav` through `SFX_094.wav`.
+- All 94 files decoded in the prior validation.
+- Format: mono, 48,000 Hz, PCM 24-bit.
 - Duration range: 0.3031875–10.1035 seconds.
 - Aggregate WAV duration: 136.8077917 seconds.
 - No missing sequence numbers detected.
+- Combined MP3 preview duration: 178.6577917 seconds.
+- WAV total plus 93 inter-clip gaps of 0.450 seconds equals 178.6577917 seconds.
+- All 94 preview segments passed waveform correlation validation in the prior run.
+- Minimum normalized correlation: 0.99951844; median: 0.99999537.
+- `SFX_PREVIEW_MAP.csv` contains 94 clip mappings plus its header, with waveform-alignment PASS records.
 
-## Passed: preview alignment
-- Uploaded MP3 preview duration: 178.6577917 seconds.
-- Aggregate WAV duration plus 93 inter-clip gaps of 0.450 seconds equals 178.6577917 seconds.
-- Compared each WAV waveform with its corresponding segment in the MP3 preview after decoding the MP3 to mono 48 kHz.
-- All 94 segments passed waveform correlation validation.
-- Minimum normalized correlation: 0.99951844.
-- Median normalized correlation: 0.99999537.
-- `SFX_PREVIEW_MAP.csv` contains the waveform-validated preview offsets.
-- This confirms technical alignment of preview segments to WAV files; it does not identify the sounds or certify semantic labels.
+**Interpretation:** technical preview alignment is validated; sound identity is not.
 
-## Pending: semantic and provenance review
-- Semantic identity, acoustic descriptions, material/source labels, and visual-action tags still require listening-based verification.
-- Technical groups are similarity buckets only, not sound categories.
-- Licensing and provenance of source recordings have not been independently established.
+### Inventory and metadata review
+- `SFX_INDEX.csv`: header plus 94 sequential clip records.
+- `SFX_METADATA.csv`: 94 clip records; semantic fields remain blank and `pending_audition`.
+- `SFX_TECHNICAL_GROUPS.csv`: 94 clip records; groups describe measured similarity only and must not be treated as semantic categories.
+- `SFX_TAGS.csv`: bilingual search taxonomy (20 concepts); `assign_to_clip=no` means these tags are not assigned to individual recordings.
+- `MANIFEST.txt`: 94 retained files and 6 removed duplicate copies are documented.
 
-## Operational decision
-**OPERATIONAL / INVENTORY-READY; SEMANTIC CATALOG PENDING AUDITION; LICENSING / PROVENANCE REVIEW PENDING.**
+### Pending SFX checks
+- Listening-based semantic identity, acoustic descriptions, source/material labels, and visual-action tags.
+- Independent source-recording provenance and licensing review.
+- Current raw WAV/MP3 binaries were not re-decoded in this documentation audit; prior validation results are preserved as historical QC evidence.
 
-The collection can be used now for inventory lookup, manual audition, and production workflows where the operator verifies the chosen sound. AI assistants may list candidate filenames, but must label them unverified when they cannot audition the WAV. Do not block all use solely because semantic metadata is incomplete. Do not claim confirmed semantic matches, complete semantic annotation, or rights clearance until the relevant reviews are completed.
+**SFX status:** **OPERATIONAL / INVENTORY-READY; SEMANTIC CATALOG PENDING AUDITION; LICENSING / PROVENANCE REVIEW PENDING.**
 
+## 2. Font text / typography — intake QC
 
-## Font collection setup
-- Added `FONT_INDEX.csv` as the structured font inventory schema.
-- Added `FONT_LIBRARY_GUIDE.md` with typography selection, motion-graphics workflow, license checks, and QC requirements.
-- Added `FONTS/README.md` with directory and redistribution rules.
-- No font binaries have been added yet; the actual font collection and per-font license verification are pending.
-- Do not claim a font is locally available until its file exists and is indexed. Do not claim redistribution clearance until the exact license is checked.
+- User-provided archive: `Best-50-Fonts-For-Designers-by-mrgraphiz.zip`.
+- Source page: https://motioneditz.com/fonts-pack-for-designers; user confirmed downloading via that page's own button.
+- 126 TTF/OTF files were detected in the ZIP (the title says “Best 50”).
+- Family/style/version metadata was readable inside the files during the earlier intake inspection.
+- No standalone license, readme, or attribution document was present in the ZIP.
+- Some filenames contain personal-use/demo wording; these are warnings requiring rights review.
+- Technical embedding flags do not establish copyright permission or a license.
+- Font binaries have not been copied into this repository.
+- `FONT_INDEX.csv` currently contains only its header. The 126 file-level records have **not** yet been committed to the index. Therefore the repository cannot yet perform reliable per-family/style lookup for this archive.
 
-## Combined repository status
-**SOUND: OPERATIONAL / INVENTORY-READY; SEMANTIC CATALOG PENDING AUDITION; LICENSING / PROVENANCE REVIEW PENDING.**
+**Font status:** **REFERENCE WORKFLOW ACTIVE; ARCHIVE SOURCE RECORDED; FILE-LEVEL INDEX NOT POPULATED; LICENSE / REDISTRIBUTION UNVERIFIED; NO FONT BINARIES STORED.**
 
-**FONTS: CATALOG SCAFFOLD READY; FONT FILES AND PER-FONT LICENSE REVIEW PENDING.**
+Permitted current use: general typography guidance and reference to the archive's stated source/count. Do not claim individual archive fonts are searchable from the repository, installed, locally available, render-tested, cleared for commercial use, embeddable, modifiable, or redistributable.
 
+## 3. Documentation and AI instruction QC
 
-## Font collection — current intake status
-- Reference mode: **REFERENCE_ACTIVE / LICENSE_UNVERIFIED**.
-- MotionEditz archive: 126 TTF/OTF files inventoried from the user-confirmed download page.
-- The ZIP contained no standalone license/readme/attribution document.
-- Font binaries are not stored in this repository.
-- Catalog/reference discovery is enabled; installation, commercial use, embedding, modification, and redistribution rights are not established.
-- Do not claim local availability or render verification for archive fonts.
-- Do not add any archive font binary unless its exact license authorizes redistribution in this repository.
+Reviewed in this audit:
+- `README.md`, `AGENTS.md`, `AI_PLATFORM_GUIDE.md`
+- `CHATGPT_INSTRUCTIONS.md`, `CLAUDE.md`, `GEMINI.md`
+- `.github/copilot-instructions.md`, `.cursor/rules/prv-s.mdc`, `.windsurfrules`, `.clinerules/01-prv-s.md`, `.continue/rules/prv-s.md`
+- `SFX_MATCHING_TEMPLATE.md`, `FONT_LIBRARY_GUIDE.md`, `FONTS/README.md`
+- `SFX_INDEX.csv`, `SFX_METADATA.csv`, `SFX_TAGS.csv`, `SFX_PREVIEW_MAP.csv`, `SFX_TECHNICAL_GROUPS.csv`, `MANIFEST.txt`, `FONT_INDEX.csv`
+
+Corrections made:
+- Removed outdated statements describing the repository as private; current GitHub visibility is public.
+- Aligned AI platform instructions with the combined SFX + font text/typography purpose.
+- Clarified that the MotionEditz archive is reference-only and that `FONT_INDEX.csv` is still schema-only.
+- Clarified that SFX taxonomy and technical groups are not semantic clip assignments.
+- Updated SFX matching template to refer to the repository without stale privacy wording.
+- Reconciled the readiness descriptions so no document claims the font catalog is complete.
+
+## 4. Repository-level disposition
+
+**READY FOR:** SFX inventory lookup and manual audition; SFX preview navigation; typography guidance; repository-first asset discovery; external fallback searches with source/license reporting.
+
+**NOT YET READY FOR:** AI semantic SFX matching without audition; automated font family/style lookup from the 126-file archive; claims of blanket font commercial use or redistribution; claims that all binary assets were freshly revalidated in this audit.
+
+## 5. Remaining work to reach full production readiness
+1. Populate `FONT_INDEX.csv` with the 126 file-level records from the original ZIP, clearly marked `metadata_only_license_pending`; leave all permission fields unknown and `file_path` blank.
+2. Obtain authoritative rights evidence per font family/version before installing or redistributing any binary.
+3. Audition and annotate all 94 SFX clips; record source/license evidence for the recordings.
+4. Run a fresh binary-level check of all WAV/MP3/font files from a repository checkout.
+5. Verify the complete Git tree and all binary paths from a fresh clone before declaring the entire repository fully production-ready.

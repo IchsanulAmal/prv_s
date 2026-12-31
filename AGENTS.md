@@ -6,8 +6,9 @@ This repository is the private source of truth for the user's reusable sound-eff
 ## Start here
 1. Read `README.md` for the collection overview.
 2. Read `SFX_INDEX.csv` for the machine-readable list of clips, filenames, source clips, and durations.
-3. Read `MANIFEST.txt` for the detailed provenance and duplicate-review record.
-4. Audio assets are in `WAV/`; the combined listening preview is `SFX_Preview_All.mp3`.
+3. Read `SFX_METADATA.csv` for acoustic descriptions and matching tags when populated. Blank or `pending_audition` fields are unknown; never infer them from filenames.
+4. Read `MANIFEST.txt` for the detailed provenance and duplicate-review record.
+5. Audio assets are in `WAV/`; the combined listening preview is `SFX_Preview_All.mp3`.
 
 ## Rules when selecting audio
 - Prefer an existing WAV from this repository whenever it matches the requested sound.

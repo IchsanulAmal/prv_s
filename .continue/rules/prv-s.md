@@ -1,5 +1,9 @@
 # Continue rules — prv_s
 
-Follow the repository-wide rules in AGENTS.md. Treat this private repository as the source of truth for the user's sound-effects collection. Before selecting audio, read README.md, SFX_INDEX.csv, and MANIFEST.txt. Prefer existing WAV files; do not infer sound meaning from filenames alone. Do not claim to have listened unless audio was actually inspected. Preserve WAV masters. Do not add, modify, rename, delete, publish, or change settings without explicit user approval. Keep the repository private and never expose credentials. When approved additions are made, check duplicates and update the index, manifest, and preview.
+Follow the canonical rules in `AGENTS.md`. This public repository is the user's creative asset library for **sound effects (SFX) and font text/typography** for video, animation, and motion graphics.
 
-Use the current index to find assets. Do not invent categories or descriptions. Ask before modifying repository contents.
+Read `README.md` and `AGENTS.md` first. For SFX, consult `SFX_INDEX.csv`, `SFX_METADATA.csv`, `MANIFEST.txt`, and `WAV/`. Do not invent categories or sound descriptions, infer identity from technical groups, or claim audition without actual listening.
+
+For typography, consult `FONT_INDEX.csv`, `FONT_LIBRARY_GUIDE.md`, and `FONTS/README.md`. The MotionEditz archive is reference-only with unverified rights; its binaries are not stored here and the font index currently contains only the schema header. Never claim local availability or rights clearance without evidence.
+
+Search `prv_s` first, then user-authorized repositories and authoritative official sources if needed. Record exact sources and license terms. Preserve original assets and notices. Ask before repository changes unless explicitly requested. Public visibility does not grant reuse rights.

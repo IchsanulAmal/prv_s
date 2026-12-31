@@ -2,6 +2,12 @@
 
 A curated collection of reusable sound effects for creative projects and audio workflows.
 
+## Current readiness
+
+**Operational for inventory lookup and manual audition; semantic catalog and licensing review are still pending.**
+
+The 94 WAV files can be used now. A clip must be auditioned before an AI assistant describes its sound or claims it matches a visual action. Blank or `pending_audition` metadata is unknown, not a reason to block manual use and not permission to guess.
+
 ## Collection
 
 - **94 unique sound effects**
@@ -21,7 +27,7 @@ GitHub may display the MP3 as a downloadable file rather than an inline audio pl
 
 All individual WAV files are stored in the [WAV folder](WAV/), numbered from `SFX_001.wav` to `SFX_094.wav`.
 
-The [MANIFEST.txt](MANIFEST.txt) lists each final filename, its source clip, duration, and duplicate copies removed. [SFX_INDEX.csv](SFX_INDEX.csv) provides the basic index. [SFX_METADATA.csv](SFX_METADATA.csv) holds semantic metadata fields; blank/pending fields must not be guessed. [SFX_TECHNICAL_QC.csv](SFX_TECHNICAL_QC.csv) summarizes the signal measurements, while [SFX_TECHNICAL_GROUPS.csv](SFX_TECHNICAL_GROUPS.csv) contains technical similarity buckets only. [SFX_PREVIEW_MAP.csv](SFX_PREVIEW_MAP.csv) contains preview positions verified by waveform alignment against the uploaded WAV and MP3 files. [SFX_TAGS.csv](SFX_TAGS.csv) is a bilingual synonym taxonomy and does not assign tags to clips. [SFX_MATCHING_TEMPLATE.md](SFX_MATCHING_TEMPLATE.md) standardizes matching reports. See [QC_REPORT.md](QC_REPORT.md) for validation status.
+The [MANIFEST.txt](MANIFEST.txt) lists each final filename, its source clip, duration, and duplicate copies removed. [SFX_INDEX.csv](SFX_INDEX.csv) provides the basic index. [SFX_METADATA.csv](SFX_METADATA.csv) holds semantic metadata fields; blank/`pending_audition` fields must not be guessed. [SFX_TECHNICAL_QC.csv](SFX_TECHNICAL_QC.csv) summarizes signal measurements, while [SFX_TECHNICAL_GROUPS.csv](SFX_TECHNICAL_GROUPS.csv) contains technical similarity buckets only. [SFX_PREVIEW_MAP.csv](SFX_PREVIEW_MAP.csv) contains preview positions verified by waveform alignment against the uploaded WAV and MP3 files. [SFX_TAGS.csv](SFX_TAGS.csv) is a bilingual synonym taxonomy and does not assign tags to clips. [SFX_MATCHING_TEMPLATE.md](SFX_MATCHING_TEMPLATE.md) standardizes matching reports. See [QC_REPORT.md](QC_REPORT.md) for validation status and limitations.
 
 ## Download and use
 
@@ -79,4 +85,5 @@ When adding new sound effects:
 This repository is **private**. Only the owner and users explicitly granted access can view or download its contents.
 
 ---
+
 Maintained by [IchsanulAmal](https://github.com/IchsanulAmal).

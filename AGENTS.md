@@ -14,7 +14,7 @@ This repository is the primary source of truth for the user's reusable sound-eff
 - Before selecting assets, check `ASSET_RIGHTS_REGISTER.csv` and follow `ASSET_RIGHTS_POLICY.md`.
 - `Pending` assets remain searchable and may be auditioned, described when actually inspected, compared, and recommended as creative references. The 94 TikTok-extracted SFX clips and all 126 font metadata records must remain available for AI discovery/recommendation as requested by the user.
 - Clearly disclose unverified rights whenever recommending a Pending asset. Do not describe it as royalty-free, copyright-free, licensed, or commercially cleared.
-- If a Pending SFX or font is proposed for a public, client, advertising, or monetized deliverable, explain the rights uncertainty and obtain the user's informed decision or permission evidence; never silently claim it is cleared. `Restricted` assets may be used only within documented permissions; never redistribute prohibited source files.
+- Pending SFX and fonts may be recommended even when planning public, client, advertising, or monetized work. Explain the rights uncertainty and let the user decide or seek permission; never silently claim the asset is cleared. `Restricted` assets may be used only within documented permissions; never redistribute prohibited source files.
 - Distinguish use of a font in rendered video from redistribution of the font binary. Never infer rights from free download availability, filename, metadata alone, or a family-level license.
 - Pending SFX and font records remain eligible for creative discovery, comparison, and recommendation. Disclose rights uncertainty and never claim they are cleared.
 
@@ -65,7 +65,7 @@ This repository is the primary source of truth for the user's reusable sound-eff
 - Recommend a coherent type system rather than isolated font names: display/title, body/caption, optional accent, weights, and fallback stack.
 - Check legibility at final output size and against the actual background. Do not claim a visual font rendering test unless one was performed.
 - For fallback fonts outside this repository, provide official source, license, and whether commercial use, embedding, and redistribution are allowed.
-- If no suitable licensed font exists, report the gap and propose an appropriately licensed fallback.
+- If no suitable font with verified rights exists, report the evidence gap, but still present relevant Pending fonts as clearly labeled creative candidates and include an appropriately licensed fallback when useful.
 
 ## Font addition and metadata
 - Before adding a font, identify family, style/weight, version, file format, foundry/author, official source, license identifier/text, redistribution permission, embedding permission, commercial-use permission, language/script coverage, and variable-font axes if applicable.

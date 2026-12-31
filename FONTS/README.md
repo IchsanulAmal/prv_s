@@ -62,3 +62,15 @@ Important:
 - Do not change `commercial_use`, `embedding_permission`, `redistribution_permission`, or `modification_permission` from `unknown` based solely on a family name.
 - Do not upload binaries to this public repository until the exact license text and required notices for the exact file are confirmed.
 - A font's ability to be used in a rendered video/image is not the same as permission to redistribute the font binary.
+
+
+## Embedded license evidence audit — 2027-01-01
+
+The original ZIP was re-opened and the embedded font name-table license strings were inspected for the following files:
+
+- **Poppins (18 files):** the embedded name-table license text explicitly identifies SIL Open Font License 1.1 and links to the OFL. The index records these files as embedded_license_OFL_1.1; commercial use, embedding, redistribution, and modification are recorded as permitted subject to OFL terms.
+- **Montserrat Bold (1 file):** the embedded name-table license text explicitly identifies SIL Open Font License 1.1 and links to the OFL. The same OFL-conditional permissions are recorded.
+- **BebasNeue.otf (1 file):** this package's file embeds a Dharma Type EULA, not the newer OFL license. Its embedded EULA allows commercial/non-commercial work, but prohibits redistribution without permission and prohibits modification. The index records that restriction.
+- **BEBAS___.TTF (Bebas legacy file):** no license string was found in its font name table; its permissions remain unknown.
+
+This evidence is specific to the actual files inspected in the supplied ZIP. It must not be generalized to other versions, other Bebas Neue family distributions, or similarly named fonts. For Poppins and Montserrat, retain the OFL copyright and license text when redistributing binaries; comply with the Reserved Font Names and other OFL conditions. This repository still does not contain font binaries.

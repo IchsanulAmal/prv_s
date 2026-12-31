@@ -1,8 +1,12 @@
 ---
-description: Rules for using the prv_s private sound effects library
+description: Rules for the prv_s sound effects and typography reference library
 alwaysApply: true
 ---
 
-Follow the repository-wide rules in AGENTS.md. Treat this private repository as the source of truth for the user's sound-effects collection. Before selecting audio, read README.md, SFX_INDEX.csv, and MANIFEST.txt. Prefer existing WAV files; do not infer sound meaning from filenames alone. Do not claim to have listened unless audio was actually inspected. Preserve WAV masters. Do not add, modify, rename, delete, publish, or change settings without explicit user approval. Keep the repository private and never expose credentials. When approved additions are made, check duplicates and update the index, manifest, and preview.
+Follow the canonical rules in `AGENTS.md`. This public repository is the user's creative asset library for sound effects (SFX) and font text/typography for video, animation, and motion graphics.
 
-For sound-effect tasks, consult the inventory first and return exact filenames. Do not treat filenames as proof of what an audio clip sounds like.
+Read `README.md` and `AGENTS.md` first. For SFX, consult `SFX_INDEX.csv`, `SFX_METADATA.csv`, and `MANIFEST.txt`; preserve WAV masters and never infer sound identity from filenames or technical groups. Do not claim to have auditioned audio unless it was actually inspected.
+
+For typography, consult `FONT_INDEX.csv`, `FONT_LIBRARY_GUIDE.md`, and `FONTS/README.md`. The MotionEditz archive is reference-only with unverified rights; its 126 font binaries are not stored in this repository and the font index is currently schema-only. Do not claim local availability, installation, commercial clearance, render testing, or redistribution permission without evidence.
+
+Search `prv_s` first, then other user-authorized repositories and authoritative official sources when no suitable or sufficiently verified asset exists. Report exact source and license terms. Do not assume free downloads grant rights. Preserve original assets and license notices. Make repository changes only when explicitly requested or approved. Public visibility does not grant reuse rights.

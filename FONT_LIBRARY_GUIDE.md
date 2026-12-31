@@ -29,7 +29,7 @@ Current status: **REFERENCE_ACTIVE / LICENSE_UNVERIFIED** for the MotionEditz ar
 5. Explain hierarchy: title, subtitle, body, caption, emphasis, and fallback fonts.
 6. Check legibility at the actual final output size, expected viewing distance, on-screen duration, and background contrast. Consider stroke, shadow, backing panel, or spacing only when needed.
 7. If actual rendering cannot be tested, clearly label the recommendation as design guidance rather than render-verified.
-8. If no suitable local candidate exists, search official sources or other user-authorized libraries. State source and license details. Do not silently claim an external font is part of this repository.
+8. If no suitable or sufficiently verified local candidate exists, search other user-authorized repositories and authoritative official sources (for example, the font author's or foundry's website). Compare candidates for visual fit, language coverage, software compatibility, and documented rights for the intended project. State the exact source, license, commercial-use, embedding, redistribution, and attribution terms where available. Prefer a clearly licensed candidate; do not treat a third-party repository upload or free download as proof of permission. Do not silently claim an external font is part of this repository.
 
 ## Font licensing and redistribution
 

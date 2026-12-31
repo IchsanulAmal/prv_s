@@ -5,7 +5,7 @@ A repository-first creative reference library for **sound effects (SFX)** and **
 ## Collections and current readiness
 
 - **SFX:** 94 WAV clips are indexed and technically checked. Preview alignment passed for all 94 clips. Semantic identification still requires listening; source-recording rights/provenance are not fully verified.
-- **Font text / typography:** reference workflow is active. A user-provided MotionEditz ZIP contained 126 TTF/OTF files, but no license/readme/attribution document. Font binaries are not stored here. **Important:** `FONT_INDEX.csv` currently contains only its header; the 126 individual font records have not yet been committed. Do not imply that the archive is searchable by individual font family in this repository yet.
+- **Font text / typography:** `FONT_INDEX.csv` contains 126 file-level metadata records extracted from the user-provided ZIP. Font binaries are not stored here. Embedded license evidence was verified for 18 Poppins files and one Montserrat Bold file (SIL OFL 1.1); one Bebas Neue OTF embeds a Dharma Type EULA that prohibits redistribution without permission. Other files remain rights-unverified.
 
 This repository is the first place AI assistants should search. If no suitable or sufficiently verified local asset exists, search other user-authorized repositories and authoritative official sources, and report the exact source and applicable rights.
 
@@ -23,14 +23,14 @@ This repository is the first place AI assistants should search. If no suitable o
 
 ## Font text and typography
 
-- Current archive status: **REFERENCE_ACTIVE / LICENSE_UNVERIFIED**.
+- Current archive status: **METADATA_INDEXED / PARTIALLY_LICENSE_VERIFIED / BINARIES_NOT_STORED**.
 - Source: [MotionEditz — Fonts Pack for Designers](https://motioneditz.com/fonts-pack-for-designers); the user confirmed using the page's download button.
 - 126 TTF/OTF files were detected in the ZIP; the binaries are not committed here.
 - The archive contained no standalone license/readme/attribution document. Personal-use/demo wording in some filenames is a warning, not a grant of rights.
-- `FONT_INDEX.csv` is currently a schema-only template, not a populated 126-font catalog.
+- `FONT_INDEX.csv` contains 126 file-level metadata records. Searchable metadata does not mean the binary is available in this repository.
 - See [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md) and [FONTS/README.md](FONTS/README.md).
 
-AI assistants may use actually recorded metadata to guide discovery and recommend typography. Do not claim a font is installed, locally available, render-tested, commercially cleared, embeddable, modifiable, or redistributable unless verified. Obtain font files from authoritative sources and check exact license terms before installation or project use. Never add font binaries to this public repository without explicit redistribution permission.
+AI assistants may search the 126 metadata records. For the exact Poppins and Montserrat files whose embedded metadata states SIL OFL 1.1, follow the OFL terms and preserve required notices. The BebasNeue.otf file in this archive embeds a separate Dharma Type EULA; do not redistribute or modify it without permission. All other font permissions remain unknown unless the individual record says otherwise. Do not claim font binaries are installed, locally available, or render-tested. Never add font binaries to this public repository without explicit redistribution permission.
 
 ## AI assistant workflow
 

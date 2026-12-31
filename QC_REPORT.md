@@ -120,3 +120,12 @@ Corrections made:
 - Font license status is file-specific: 18 Poppins and 1 Montserrat Bold records have embedded SIL OFL 1.1 evidence; the BebasNeue.otf record has an embedded Dharma Type EULA with redistribution/modification restrictions; the separate legacy Bebas TTF and other font records remain unverified.
 - No font binaries are stored in the public repository.
 - **Operational disposition:** ready for repository-first SFX inventory/preview lookup and indexed font metadata discovery. Not fully production-cleared for semantic SFX matching or font binary delivery until the remaining audition and rights checks are completed.
+
+
+## 10. Asset rights register and public-production gate — 2027-01-01
+- Added `ASSET_RIGHTS_REGISTER.csv` with 220 per-file records: 94 SFX clips and 126 font files.
+- Added `ASSET_RIGHTS_POLICY.md` defining Approved, Approved-with-conditions, Restricted, Pending, and Do-not-use statuses and a public-production gate.
+- SFX: all 94 clips are Pending because exact source/provenance and rights evidence has not been recorded. Technical validation does not establish usage rights.
+- Fonts: 18 Poppins files and one Montserrat Bold file are Approved-with-conditions based on embedded SIL OFL 1.1 evidence; the archive's BebasNeue.otf is Restricted under its embedded Dharma Type EULA; the separate legacy Bebas TTF and remaining font files are Pending.
+- Pending assets must not be selected for public, client, advertising, or monetized video deliverables until exact-file rights are verified. Restricted assets may be used only within recorded permissions. Rendered-video use and source-file redistribution are tracked separately.
+- This is a precautionary rights status, not a finding that Pending assets are unlawful. Font binaries remain absent from the repository.

@@ -99,3 +99,12 @@ Corrections made:
 - Family, style, weight, stretch, format, version, and available foundry/author fields were recorded from font metadata.
 - License and permission fields remain unknown; `file_path` remains blank; every record is `metadata_only_license_pending`.
 - Font binaries were not uploaded. This update enables metadata lookup, not direct font-file retrieval or a license clearance.
+
+
+## 8. Embedded font license evidence audit
+- Re-opened the supplied archive and inspected embedded name-table license strings for candidate font files.
+- 18 Poppins files and 1 Montserrat Bold file explicitly contain SIL Open Font License 1.1 text in their embedded metadata. Their FONT_INDEX.csv records now state embedded_license_OFL_1.1; permissions are conditional on OFL compliance.
+- The archive's BebasNeue.otf file embeds a Dharma Type EULA: commercial/non-commercial use is allowed, but font redistribution without permission and modification are prohibited. Its record is marked accordingly, not as OFL.
+- The archive's separate legacy BEBAS___.TTF has no embedded license string; its rights remain unknown.
+- These findings are file-specific and do not apply automatically to other versions or similarly named font files.
+- No font binaries were uploaded. OFL license/copyright notices must accompany any future redistribution of those exact OFL files.

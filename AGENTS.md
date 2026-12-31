@@ -17,7 +17,7 @@ This repository is the primary source of truth for the user's reusable sound-eff
 - Only after a deliberate search of the relevant `prv_s` collection finds no suitable or sufficiently verified option, search other user-authorized repositories and authoritative official sources (such as the font author's or foundry's website). Compare candidates and state the exact source and license/usage/attribution terms. Prefer options with clearly documented rights suitable for the intended project; never assume a repository upload or free download is permission.
 - For every external asset, state the source and applicable license/usage/attribution terms. Never assume free, commercial, or redistributable rights.
 - Preserve original assets. Do not overwrite, rename, delete, re-encode, or reorganize them without explicit user approval.
-- Keep the repository private unless the owner explicitly authorizes public visibility. Public visibility does not itself grant reuse rights.
+- The repository is currently public. Public visibility does not itself grant reuse rights; keep credentials, confidential material, and assets without redistribution permission out of the repository.
 
 ## Sound effects
 - The 94 WAV files are available for inventory lookup and manual audition. Semantic tagging remains incomplete.
@@ -43,10 +43,10 @@ This repository is the primary source of truth for the user's reusable sound-eff
 
 ## Typography and font collection
 - Treat `FONT_INDEX.csv` and `FONT_LIBRARY_GUIDE.md` as the primary font discovery/reference sources for video titles, subtitles, captions, lower thirds, labels, UI overlays, and motion-graphic typography.
-- The MotionEditz archive is **REFERENCE_ACTIVE / LICENSE_UNVERIFIED**. Its 126 font binaries are not stored in this repository.
-- AI assistants may use actually recorded family/style/weight metadata to discover candidates and recommend typographic direction. Do not claim a font binary is installed, present locally, render-tested, commercially cleared, or redistributable unless separately verified.
+- The MotionEditz archive is **REFERENCE_ACTIVE / LICENSE_UNVERIFIED / INDEX_NOT_POPULATED**. Its 126 font binaries are not stored in this repository, and `FONT_INDEX.csv` currently contains only its header.
+- AI assistants may use family/style/weight metadata only after individual records are actually present in `FONT_INDEX.csv`. At present the index is schema-only, so do not claim that the 126 archive fonts are searchable by family/style in the repository. Do not claim a font binary is installed, present locally, render-tested, commercially cleared, or redistributable unless separately verified.
 - Read `FONT_LIBRARY_GUIDE.md` before selecting, adding, or distributing fonts.
-- Search by language/script support, intended role, style, weight, width, readability, and technical compatibility.
+- Search by language/script support, intended role, style, weight, width, readability, and technical compatibility. If the index is header-only or has no suitable verified record, say so and search other user-authorized repositories and authoritative official sources.
 - A font name or metadata record does not prove that a font file is present or that its license permits installation, redistribution, embedding, or commercial use.
 - Never add a font binary to the repository until its source and exact license have been checked and redistribution in this repository is permitted.
 - If redistribution is not permitted or unclear, retain metadata and authoritative source information only; do not upload the font binary.

@@ -10,6 +10,13 @@ This repository is the primary source of truth for the user's reusable sound-eff
 4. For typography, read `FONT_LIBRARY_GUIDE.md` and `FONT_INDEX.csv`; approved font files, if any, belong in `FONTS/`.
 5. Read `QC_REPORT.md` for known validation limitations.
 
+## Asset rights gate
+- Before recommending or using any asset in a public, client, advertising, or monetized video, check `ASSET_RIGHTS_REGISTER.csv` and follow `ASSET_RIGHTS_POLICY.md`.
+- Use only `Approved` or `Approved-with-conditions` assets for public-facing deliverables, and satisfy all recorded conditions.
+- `Pending` assets are blocked from public/client/advertising/monetized output until exact-file rights are verified. `Restricted` assets may be used only within the specific permissions recorded; never redistribute prohibited source files.
+- Distinguish use of a font in rendered video from redistribution of the font binary. Never infer rights from free download availability, filename, metadata alone, or a family-level license.
+- If no cleared suitable asset exists, explain the gap and use a verified alternative; do not silently use a pending asset.
+
 ## General priority
 - Search and evaluate this repository first for both sound effects and typography references.
 - Do not assume an asset exists: verify its inventory record and file presence.
@@ -43,8 +50,8 @@ This repository is the primary source of truth for the user's reusable sound-eff
 
 ## Typography and font collection
 - Treat `FONT_INDEX.csv` and `FONT_LIBRARY_GUIDE.md` as the primary font discovery/reference sources for video titles, subtitles, captions, lower thirds, labels, UI overlays, and motion-graphic typography.
-- The MotionEditz archive is **REFERENCE_ACTIVE / LICENSE_UNVERIFIED / INDEX_NOT_POPULATED**. Its 126 font binaries are not stored in this repository, and `FONT_INDEX.csv` currently contains only its header.
-- AI assistants may use family/style/weight metadata only after individual records are actually present in `FONT_INDEX.csv`. At present the index is schema-only, so do not claim that the 126 archive fonts are searchable by family/style in the repository. Do not claim a font binary is installed, present locally, render-tested, commercially cleared, or redistributable unless separately verified.
+- The MotionEditz archive has 126 file-level metadata records in `FONT_INDEX.csv`; its font binaries are not stored in this repository. Eighteen Poppins files and one Montserrat Bold file have embedded SIL OFL 1.1 evidence and are `Approved-with-conditions` for OFL-compliant use. The archive's BebasNeue.otf is `Restricted` under its embedded Dharma Type EULA: rendered commercial/non-commercial work is permitted, but redistribution without permission and modification are prohibited. The separate legacy Bebas TTF and all other font records remain `Pending`.
+- Check `ASSET_RIGHTS_REGISTER.csv` before selecting any font for public/client/advertising/monetized output. Never claim a font binary is present, installed, render-tested, or downloadable from this repository.
 - Read `FONT_LIBRARY_GUIDE.md` before selecting, adding, or distributing fonts.
 - Search by language/script support, intended role, style, weight, width, readability, and technical compatibility. If the index is header-only or has no suitable verified record, say so and search other user-authorized repositories and authoritative official sources.
 - A font name or metadata record does not prove that a font file is present or that its license permits installation, redistribution, embedding, or commercial use.
@@ -67,6 +74,7 @@ This repository is the primary source of truth for the user's reusable sound-eff
 - A record marked `metadata_only_license_pending` or `license_pending` is reference information only, not permission to include the binary.
 
 ## Permissions, privacy, and safety
+- Apply `ASSET_RIGHTS_POLICY.md` and `ASSET_RIGHTS_REGISTER.csv` as the production gate for all SFX and font assets.
 - Treat repository changes as read-only by default. Obtain explicit user approval for writes unless the user has explicitly requested the specific change.
 - Never store API keys, passwords, tokens, private client assets, or confidential brand material.
 - Do not publish private or client fonts/assets without authorization.

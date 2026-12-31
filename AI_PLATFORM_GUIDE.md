@@ -4,7 +4,7 @@ This guide explains how to make AI assistants use the `prv_s` creative asset lib
 
 ## Asset rights gate
 
-Before recommending or using an asset in a public, client, advertising, or monetized video, check [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv) and follow [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md). Use only Approved or Approved-with-conditions assets and follow their conditions. Pending assets are blocked from public-facing deliverables; Restricted assets may be used only within their documented permission. Distinguish rendered-video use from source-file redistribution. If a suitable cleared asset is unavailable, explain the gap and use a verified alternative.
+Before selecting an asset, check [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv) and follow [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md). Pending assets remain searchable, auditionable, and recommendable as creative references; disclose that their rights are unverified. The 94 TikTok-extracted SFX clips must remain available for AI discovery and recommendations. If a Pending asset is proposed for a public/client/advertising/monetized deliverable, explain the rights uncertainty and obtain the user's informed decision or permission evidence; do not claim it is cleared. Restricted assets may be used only within documented permissions.
 
 ## Repository-first policy
 

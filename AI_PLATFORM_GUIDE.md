@@ -1,6 +1,6 @@
 # AI platform integration guide
 
-This guide explains how to make AI coding assistants use the `prv_s` sound-effects library. The canonical policy is in [AGENTS.md](AGENTS.md); platform-specific files repeat or point to those rules.
+This guide explains how to make AI coding assistants use the `prv_s` sound-effects library. The canonical policy is in [AGENTS.md](AGENTS.md); platform-specific files repeat or point to those rules. Use [SFX_METADATA.csv](SFX_METADATA.csv) for verified acoustic descriptors and tags; treat pending or blank fields as unknown, not as permission to guess.
 
 ## Platforms with repository instruction files
 

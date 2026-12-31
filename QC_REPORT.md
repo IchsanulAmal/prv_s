@@ -17,14 +17,15 @@ Scope: structure, technical metadata, and preview-to-WAV alignment for the 94-fi
 - All 94 segments passed waveform correlation validation.
 - Minimum normalized correlation: 0.99951844.
 - Median normalized correlation: 0.99999537.
-- Preview map updated with verified waveform-alignment status.
+- `SFX_PREVIEW_MAP.csv` contains the waveform-validated preview offsets.
+- This confirms technical alignment of preview segments to WAV files; it does not identify the sounds or certify semantic labels.
 
 ## Pending: semantic and provenance review
 - Semantic identity, acoustic descriptions, material/source labels, and visual-action tags still require listening-based verification.
 - Technical groups are similarity buckets only, not sound categories.
 - Licensing and provenance of source recordings have not been independently established.
 
-## Release status
-STRUCTURE_READY; PREVIEW_ALIGNMENT_VERIFIED; SEMANTIC_CATALOG_PENDING_AUDITION; LICENSING_REVIEW_PENDING.
+## Operational decision
+**OPERATIONAL / INVENTORY-READY; SEMANTIC CATALOG PENDING AUDITION; LICENSING / PROVENANCE REVIEW PENDING.**
 
-The collection is technically indexed and preview-aligned. Do not describe it as fully semantically annotated or rights-cleared until the pending reviews are completed.
+The collection can be used now for inventory lookup, manual audition, and production workflows where the operator verifies the chosen sound. AI assistants may list candidate filenames, but must label them unverified when they cannot audition the WAV. Do not block all use solely because semantic metadata is incomplete. Do not claim confirmed semantic matches, complete semantic annotation, or rights clearance until the relevant reviews are completed.

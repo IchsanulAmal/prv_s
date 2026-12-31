@@ -1,6 +1,6 @@
 # SFX Matching Report Template
 
-Use this template for every video/audio matching task. Search the private `prv_s` repository first.
+Use this template for every video/audio matching task. Search the `prv_s` repository first.
 
 ## 1. Visual breakdown
 | Time range | Visible action / event | Motion speed | Impact / intensity | Expected sound duration | Sound role |
@@ -12,7 +12,7 @@ Use this template for every video/audio matching task. Search the private `prv_s
 2. Acoustic character: transient, tonal/noisy, low/high, sharp/soft, metallic/organic, dry/reverberant, rising/falling.
 3. Editing role: sync point, duration, intensity, tail, transition, ambience, layering.
 
-Record the exact query terms and files auditioned. Do not infer identity from filename, duration, or technical similarity group.
+Record exact query terms and files auditioned. Do not infer identity from filename, duration, or technical similarity group.
 
 ## 3. Candidate comparison
 | Candidate | Exact filename | Auditioned? | Match type | Timing fit | Texture fit | Decision |
@@ -27,7 +27,7 @@ Record the exact query terms and files auditioned. Do not infer identity from fi
 Only after three deliberate passes in `prv_s` fail:
 - Other user-authorized repositories searched:
 - External library and exact asset URL:
-- License / commercial-use terms checked:
+- Exact license / commercial-use / embedding terms checked:
 - Attribution required:
 - Reason selected / rejected:
 

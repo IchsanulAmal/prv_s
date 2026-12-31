@@ -14,7 +14,7 @@ This repository is the primary source of truth for the user's reusable sound-eff
 - Search and evaluate this repository first for both sound effects and typography references.
 - Do not assume an asset exists: verify its inventory record and file presence.
 - Distinguish verified assets from pending/unverified records.
-- Only search other user-authorized repositories or external libraries after a deliberate search of the relevant collection here finds no suitable option.
+- Only after a deliberate search of the relevant `prv_s` collection finds no suitable or sufficiently verified option, search other user-authorized repositories and authoritative official sources (such as the font author's or foundry's website). Compare candidates and state the exact source and license/usage/attribution terms. Prefer options with clearly documented rights suitable for the intended project; never assume a repository upload or free download is permission.
 - For every external asset, state the source and applicable license/usage/attribution terms. Never assume free, commercial, or redistributable rights.
 - Preserve original assets. Do not overwrite, rename, delete, re-encode, or reorganize them without explicit user approval.
 - Keep the repository private unless the owner explicitly authorizes public visibility. Public visibility does not itself grant reuse rights.

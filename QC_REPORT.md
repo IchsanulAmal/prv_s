@@ -78,3 +78,16 @@ Corrections made:
 3. Audition and annotate all 94 SFX clips; record source/license evidence for the recordings.
 4. Run a fresh binary-level check of all WAV/MP3/font files from a repository checkout.
 5. Verify the complete Git tree and all binary paths from a fresh clone before declaring the entire repository fully production-ready.
+
+
+## 6. CSV structural correction performed in this audit
+- Found `SFX_METADATA.csv` data rows had 13 fields while the header defined 14 fields; the trailing comment line also made the file invalid as a pure CSV dataset.
+- Corrected all 94 data rows by restoring the missing empty `tags_id` field and removed the non-CSV comment row.
+- Re-fetched and structurally re-parsed all six CSV files after the correction:
+  - `SFX_INDEX.csv`: 94 records; 4 columns consistently.
+  - `SFX_METADATA.csv`: 94 records; 14 columns consistently.
+  - `SFX_TAGS.csv`: 20 records; 7 columns consistently.
+  - `SFX_PREVIEW_MAP.csv`: 94 records; 12 columns consistently.
+  - `SFX_TECHNICAL_GROUPS.csv`: 94 records; 6 columns consistently.
+  - `FONT_INDEX.csv`: valid 24-column header; zero data records.
+- No row-width inconsistency remained in these six CSV files at the time of this check.

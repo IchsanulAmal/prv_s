@@ -31,5 +31,27 @@ This repository is the private source of truth for the user's reusable sound-eff
 - Never store secrets, API keys, passwords, or access tokens in this repository.
 - Report exactly which files were changed and whether the commit succeeded.
 
+## Matching sound effects to generated video or motion
+When the user asks to add sound to a generated video, animation, motion graphic, or other visual sequence, do not select a clip by keyword alone. First understand the visible action and its timing.
+
+### Matching workflow
+1. Inspect the video or motion sequence, or use the user's shot/action description if the visual file is not accessible.
+2. Break the sequence into meaningful sound moments (for example: impacts, movement, transitions, ambience, object interaction, or UI cues). Note approximate timing, intensity, texture, duration, and whether the sound should be continuous or a one-shot.
+3. Search this repository first. Consult `SFX_INDEX.csv` and `MANIFEST.txt`, then audition or inspect candidate WAV files when the audio bytes are available.
+4. Try up to three deliberate matching passes before declaring that the primary library has no suitable match. Each pass must adjust the search approach, not merely repeat the same query:
+   - Pass 1: match the literal action and object.
+   - Pass 2: match the acoustic character (such as impact, scrape, whoosh, rumble, click, texture, pitch, or material).
+   - Pass 3: match the role in the edit (timing, duration, intensity, transition, ambience, or layered combination).
+5. If a suitable match is found in `prv_s`, prefer it over external sources. Explain the chosen filename(s), intended placement/timing, and any editing needed. Do not alter the master WAV; propose or create a separate working copy only when authorized.
+6. If no suitable match is found after the three passes, the user authorizes a fallback search: check other repositories the user has access to, then reputable external sound-effect libraries or sources. Keep `prv_s` as the first-choice source, not the only source.
+7. For every fallback asset, identify its source, link, license/usage terms, and any attribution requirement where available. Do not assume that an asset is free for commercial use. Do not bypass paywalls, access controls, or licensing restrictions.
+8. If no suitable and appropriately licensed sound is found, report the gap and ask whether the user wants a custom/generated sound or wants to provide another source. Never silently use an unrelated effect.
+
+### Matching quality and transparency
+- Do not claim a visual/audio sync is verified unless you inspected the visual sequence and the audio and actually checked their timing together.
+- Distinguish an exact match from a creative approximation. Explain when multiple layers may be needed.
+- For each proposed sound, provide the file/source, approximate in/out timing, and why its acoustic character fits the action.
+- A sound's filename, index row, or text description is not proof of what it sounds like; audition it when possible.
+
 ## When no suitable clip exists
 Tell the user that no matching clip was found. Do not silently substitute an unrelated effect or generate a replacement unless the user asks.

@@ -4,7 +4,7 @@ This guide explains how to make AI assistants use the `prv_s` creative asset lib
 
 ## Asset rights gate
 
-Before selecting an asset, check [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv) and follow [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md). Pending assets remain searchable, auditionable, and recommendable as creative references; disclose that their rights are unverified. The 94 TikTok-extracted SFX clips must remain available for AI discovery and recommendations. If a Pending asset is proposed for a public/client/advertising/monetized deliverable, explain the rights uncertainty and obtain the user's informed decision or permission evidence; do not claim it is cleared. Restricted assets may be used only within documented permissions.
+Before selecting an asset, check [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv) and follow [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md). Pending SFX and font records remain searchable and recommendable as creative references; SFX may be auditioned and described when actually inspected; disclose that their rights are unverified. The 94 TikTok-extracted SFX clips and all 126 font metadata records must remain available for AI discovery and recommendations. If a Pending SFX or font is proposed for a public/client/advertising/monetized deliverable, explain the rights uncertainty and obtain the user's informed decision or permission evidence; do not claim it is cleared. Restricted assets may be used only within documented permissions.
 
 ## Repository-first policy
 

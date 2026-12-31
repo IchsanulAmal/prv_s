@@ -1,46 +1,47 @@
-# FONTS — Font Assets and Reference Collection
+# FONTS — Font Text and Typography Reference
 
 ## Current operating mode
 
-**REFERENCE_ACTIVE / LICENSE_UNVERIFIED**
+**REFERENCE_ACTIVE / LICENSE_UNVERIFIED / INDEX_NOT_POPULATED**
 
-The MotionEditz archive is accepted as a reference collection for font discovery and typography recommendations. Its 126 TTF/OTF files are not stored in this repository. AI assistants may use verified metadata when available to identify candidate families/styles and discuss visual direction, but must not claim that the binary is installed, locally available, render-tested, commercially cleared, or redistributable.
+The MotionEditz archive is recorded as a reference source for typography discovery. Its 126 TTF/OTF binaries are not stored in this repository. The repository's `FONT_INDEX.csv` currently contains only its header; individual family/style records have not yet been committed. Therefore AI assistants must not claim that the 126 fonts are searchable by name through the repository index.
 
-## Archive source and inventory
+## Archive source and intake facts
 
 - Archive: `Best-50-Fonts-For-Designers-by-mrgraphiz.zip`
 - Source page: https://motioneditz.com/fonts-pack-for-designers
-- Download method: user confirmed download through the page's own download button.
+- Download method: user confirmed download through the page's own button.
 - 126 TTF/OTF files were detected, despite the archive title saying “Best 50”.
-- Internal family/style/version metadata was readable where present.
+- Internal family/style/version metadata was readable during the earlier intake inspection.
 - No standalone license, readme, or attribution document was included.
-- Some filenames contain terms such as “PERSONAL USE”, “PersonalUseOnly”, or “DEMO”; these are rights-review warnings.
+- Some filenames contain terms such as “PERSONAL USE”, “PersonalUseOnly”, or “DEMO”; these are rights-review warnings, not permission.
 - Technical embedding flags do not establish a license.
-- The source page could not be directly inspected during review because it returned a bot-verification page. A separate MotionEditz page for another pack is not evidence of this archive's terms.
+- The source page could not be directly inspected during review because it returned a bot-verification page. A separate page for a different MotionEditz pack is not evidence of this archive's terms.
 
 ## What is enabled
 
-- Use the collection as a reference for discovering font names and styles.
-- Recommend typography directions and candidate families for video and motion graphics.
-- Use family/style/weight metadata only when it has actually been extracted and recorded.
-- Explain that a candidate needs to be obtained from its authoritative source and checked before installation or project use.
-- Prefer a verified, appropriately licensed alternative when a project requires confirmed commercial rights.
+- General typography guidance and font discovery strategy.
+- Recording the archive's stated source and file count.
+- Using individual metadata only after it has actually been added to `FONT_INDEX.csv`.
+- Searching other user-authorized repositories and authoritative official sources when the local index has no suitable or sufficiently verified candidate.
+- Comparing candidates for visual fit, language coverage, software compatibility, and documented rights.
 
 ## What is not cleared
 
-- No blanket commercial-use permission is established.
-- No blanket embedding permission is established.
-- No redistribution or modification permission is established.
-- Do not commit or redistribute any of the 126 font binaries based only on download availability.
-- Do not claim the font is installed, locally available, or render-tested unless that has separately been confirmed.
+- No blanket commercial-use, embedding, redistribution, or modification permission is established.
+- No font binary from the archive is stored in this repository.
+- Do not claim that an archive font is installed, locally available, searchable by name in the repository, or render-tested unless separately verified.
+- Do not commit or redistribute any archive binary based only on download availability.
 
-## Before adding a font binary
+## Before adding font metadata or binaries
 
-1. Identify the exact family, style, version, and file.
-2. Obtain the authoritative license from the font author/foundry or another reliable rights holder.
-3. Record commercial use, embedding, redistribution, modification, and attribution terms separately.
-4. Preserve required license/copyright/OFL/attribution documents.
-5. Add the binary only when its exact license permits redistribution in this repository.
-6. Update `../FONT_INDEX.csv` and verify the file path.
+1. Extract exact family, style, weight, format, and version from the source font file; do not guess from filenames.
+2. Add one record per font file/style to `../FONT_INDEX.csv`, with `file_path` blank while the binary is absent.
+3. Use `metadata_only_license_pending` while rights remain unverified; leave permission fields unknown.
+4. Obtain authoritative license evidence from the font author/foundry or another reliable rights holder.
+5. Record commercial use, embedding, redistribution, modification, and attribution terms separately.
+6. Preserve required license/copyright/OFL/attribution documents.
+7. Add a binary only when its exact license permits redistribution in this repository.
+8. Verify the file path, file integrity, and render behavior before marking it locally available.
 
 See [FONT_LIBRARY_GUIDE.md](../FONT_LIBRARY_GUIDE.md) and [AGENTS.md](../AGENTS.md) for the complete workflow.

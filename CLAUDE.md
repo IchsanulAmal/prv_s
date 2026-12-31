@@ -1,5 +1,7 @@
 # Claude project instructions
 
-This repository is a private sound-effects library. Follow the shared repository rules in `AGENTS.md` for every task.
+This is the `prv_s` creative asset library for **sound effects (SFX) and font text/typography** used in video, animation, and motion graphics.
+
+Follow the canonical repository rules in `AGENTS.md` for every task.
 
 @AGENTS.md

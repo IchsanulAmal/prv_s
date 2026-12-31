@@ -43,9 +43,9 @@ Scope: repository documentation, available CSV indexes, SFX technical records, p
 - Some filenames contain personal-use/demo wording; these are warnings requiring rights review.
 - Technical embedding flags do not establish copyright permission or a license.
 - Font binaries have not been copied into this repository.
-- `FONT_INDEX.csv` currently contains only its header. The 126 file-level records have **not** yet been committed to the index. Therefore the repository cannot yet perform reliable per-family/style lookup for this archive.
+- `FONT_INDEX.csv` now contains 126 file-level metadata records extracted from the user-provided ZIP. Family, style, weight, format, version, and available foundry/author fields were populated from font metadata. Font binaries remain absent.
 
-**Font status:** **REFERENCE WORKFLOW ACTIVE; ARCHIVE SOURCE RECORDED; FILE-LEVEL INDEX NOT POPULATED; LICENSE / REDISTRIBUTION UNVERIFIED; NO FONT BINARIES STORED.**
+**Font status:** **METADATA INDEXED (126 FILE RECORDS); LICENSE / REDISTRIBUTION UNVERIFIED; NO FONT BINARIES STORED.**
 
 Permitted current use: general typography guidance and reference to the archive's stated source/count. Do not claim individual archive fonts are searchable from the repository, installed, locally available, render-tested, cleared for commercial use, embeddable, modifiable, or redistributable.
 
@@ -68,12 +68,12 @@ Corrections made:
 
 ## 4. Repository-level disposition
 
-**READY FOR:** SFX inventory lookup and manual audition; SFX preview navigation; typography guidance; repository-first asset discovery; external fallback searches with source/license reporting.
+**READY FOR:** SFX inventory lookup and manual audition; SFX preview navigation; indexed font family/style metadata lookup; typography guidance; repository-first asset discovery; external fallback searches with source/license reporting.
 
-**NOT YET READY FOR:** AI semantic SFX matching without audition; automated font family/style lookup from the 126-file archive; claims of blanket font commercial use or redistribution; claims that all binary assets were freshly revalidated in this audit.
+**NOT YET READY FOR:** AI semantic SFX matching without audition; retrieving/using the font binaries directly from this repository; claims of blanket font commercial use or redistribution; claims that all binary assets were freshly revalidated in this audit.
 
 ## 5. Remaining work to reach full production readiness
-1. Populate `FONT_INDEX.csv` with the 126 file-level records from the original ZIP, clearly marked `metadata_only_license_pending`; leave all permission fields unknown and `file_path` blank.
+1. Obtain authoritative rights evidence per font family/version; then populate license fields and add binaries only where redistribution is permitted.
 2. Obtain authoritative rights evidence per font family/version before installing or redistributing any binary.
 3. Audition and annotate all 94 SFX clips; record source/license evidence for the recordings.
 4. Run a fresh binary-level check of all WAV/MP3/font files from a repository checkout.
@@ -91,3 +91,11 @@ Corrections made:
   - `SFX_TECHNICAL_GROUPS.csv`: 94 records; 6 columns consistently.
   - `FONT_INDEX.csv`: valid 24-column header; zero data records.
 - No row-width inconsistency remained in these six CSV files at the time of this check.
+
+
+## 7. Font metadata indexing update
+- Reopened the user-provided ZIP and extracted metadata from 126 TTF/OTF files.
+- Populated `FONT_INDEX.csv` with 126 records; the CSV was re-fetched and verified to contain 127 lines including the header.
+- Family, style, weight, stretch, format, version, and available foundry/author fields were recorded from font metadata.
+- License and permission fields remain unknown; `file_path` remains blank; every record is `metadata_only_license_pending`.
+- Font binaries were not uploaded. This update enables metadata lookup, not direct font-file retrieval or a license clearance.

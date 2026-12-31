@@ -1,6 +1,10 @@
 # AI platform integration guide
 
-This guide explains how to make AI coding assistants use the `prv_s` sound-effects library. The canonical policy is in [AGENTS.md](AGENTS.md); platform-specific files repeat or point to those rules.
+This guide explains how to make AI coding assistants use the `prv_s` creative asset library. The canonical policy is in [AGENTS.md](AGENTS.md); platform-specific files repeat or point to those rules.
+
+## Repository-first policy
+
+For both sound effects and fonts, search `prv_s` first. Use external sources only after a deliberate search of the relevant local collection finds no suitable asset. Public repository access does not imply that every platform automatically reads the instructions or can play/process every binary file.
 
 ## Platforms with repository instruction files
 
@@ -8,37 +12,41 @@ This guide explains how to make AI coding assistants use the `prv_s` sound-effec
 |---|---|---|
 | GitHub Copilot | [`.github/copilot-instructions.md`](.github/copilot-instructions.md) | Repository custom instructions for supported Copilot experiences. |
 | Cursor | [`.cursor/rules/prv-s.mdc`](.cursor/rules/prv-s.mdc) | Project rule configured to apply always. |
-| Windsurf | [`.windsurfrules`](.windsurfrules) | Root-level rules file; support can vary by Windsurf version. |
-| Cline | [`.clinerules/01-prv-s.md`](.clinerules/01-prv-s.md) | Workspace rule file; verify Cline's current rules settings. |
-| Continue | [`.continue/rules/prv-s.md`](.continue/rules/prv-s.md) | Project rule; verify rules are enabled in the installed Continue version. |
+| Windsurf | [`.windsurfrules`](.windsurfrules) | Root-level rules file; support can vary by version. |
+| Cline | [`.clinerules/01-prv-s.md`](.clinerules/01-prv-s.md) | Workspace rule file; verify current settings. |
+| Continue | [`.continue/rules/prv-s.md`](.continue/rules/prv-s.md) | Project rule; verify rules are enabled. |
 | Claude Code | [`CLAUDE.md`](CLAUDE.md) | Reads project instructions when repository is opened as a Claude Code project. |
-| Gemini / Antigravity | [`GEMINI.md`](GEMINI.md) | Keep repository open as the workspace; confirm the installed agent reads workspace instructions. |
-| General agents | [`AGENTS.md`](AGENTS.md) | Shared rules for tools that support the AGENTS.md convention. |
+| Gemini / Antigravity | [`GEMINI.md`](GEMINI.md) | Keep repository open as the workspace; confirm workspace instructions are loaded. |
+| General agents | [`AGENTS.md`](AGENTS.md) | Shared rules for tools supporting the AGENTS.md convention. |
 | ChatGPT | [`CHATGPT_INSTRUCTIONS.md`](CHATGPT_INSTRUCTIONS.md) | Reference for a ChatGPT Project or connected-repository workflow; not automatically loaded into every chat by GitHub connection alone. |
 
-## Other assistants and tools
+For tools that do not automatically read one of these files, open the repository as the project/workspace and configure project instructions to read `AGENTS.md`.
 
-For tools that do not automatically read one of the files above, open this repository as the project/workspace and configure their project-level instructions to read `AGENTS.md`. If the tool cannot read repository instructions, it will need a one-time project configuration or explicit context. Do not assume merely installing or connecting a GitHub app automatically activates these rules.
+## Sound-effect workflow
 
-## Access to private audio
+Use [SFX_INDEX.csv](SFX_INDEX.csv) for inventory and [SFX_METADATA.csv](SFX_METADATA.csv) for verified semantic descriptions. Blank or pending fields are unknown. The 94 WAVs are available for inventory lookup and manual audition; do not infer sound identity from filenames or technical measurements. Follow the three-pass matching workflow in [AGENTS.md](AGENTS.md). If audio cannot be auditioned, label candidates as unverified. External fallback assets need source and license/attribution details.
 
-Repository text access does not guarantee binary WAV playback. The AI tool must have permission to read the private repository and a supported way to retrieve the WAV bytes to listen to or process audio. Never make the repository public to work around access limitations.
+## Font and typography workflow
 
-## Visual-to-audio matching and fallback policy
+Use [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md) and [FONT_INDEX.csv](FONT_INDEX.csv) as the primary font collection references. Check that a listed font file actually exists before recommending it as locally available. Search by role (display/title, body, subtitle/caption, UI/label), style/mood, weight, width, language/script coverage, readability, and compatibility with the target editing software.
 
-All supported assistants should follow the matching workflow in [AGENTS.md](AGENTS.md) when selecting sound effects for generated video or motion. The `prv_s` repository is always the first source. The assistant should inspect the visual action and timing, then make up to three meaningfully different matching passes (literal action, acoustic character, and edit/timing role). Pending semantic metadata does not block manual use, but it must not be treated as verified. If audio cannot be auditioned, present candidate filenames as unverified candidates, not confirmed matches. Only after the repository search has been completed should the assistant check other authorized repositories or reputable external sound libraries. External assets must be accompanied by source and license/attribution information where available. Never silently use an unrelated sound or assume an asset is commercially reusable.
+For each video/motion brief, recommend a coherent typography system where useful: title/display face, supporting/body face, optional accent face, available weights, hierarchy, and fallback fonts. Consider platform, audience, visual mood, screen dimensions, reading distance, time on screen, background contrast, and animation. Verify actual rendering and legibility at final size when possible; otherwise state that it is a design recommendation, not a render-tested result.
 
-## Search and matching data files
+Never upload or redistribute font binaries unless the exact license permits it. Record source, license, commercial-use, embedding, and redistribution permissions. If rights are unclear, list an official source link and mark the record pending; do not add the binary. Preserve license and attribution files.
 
-- [SFX_INDEX.csv](SFX_INDEX.csv): filename and source inventory.
-- [SFX_METADATA.csv](SFX_METADATA.csv): verified semantic descriptions only; blank or pending fields are unknown.
-- [SFX_TECHNICAL_ANALYSIS.csv](SFX_TECHNICAL_ANALYSIS.csv): measured signal features, not semantic labels.
-- [SFX_TECHNICAL_GROUPS.csv](SFX_TECHNICAL_GROUPS.csv): coarse technical similarity buckets, not sound categories.
-- [SFX_PREVIEW_MAP.csv](SFX_PREVIEW_MAP.csv): preview timestamps validated by waveform alignment against the MP3; this is not semantic validation.
-- [SFX_TAGS.csv](SFX_TAGS.csv): bilingual search synonyms. This is a vocabulary only; do not assign a tag to a clip without auditioning it.
-- [SFX_MATCHING_TEMPLATE.md](SFX_MATCHING_TEMPLATE.md): recommended result format.
-- [QC_REPORT.md](QC_REPORT.md): current validation and release limitations.
+## Search data files
+
+- [SFX_INDEX.csv](SFX_INDEX.csv): sound inventory.
+- [SFX_METADATA.csv](SFX_METADATA.csv): verified sound descriptors.
+- [SFX_TAGS.csv](SFX_TAGS.csv): bilingual sound search vocabulary.
+- [SFX_PREVIEW_MAP.csv](SFX_PREVIEW_MAP.csv): waveform-validated preview offsets.
+- [SFX_TECHNICAL_GROUPS.csv](SFX_TECHNICAL_GROUPS.csv): technical similarity buckets, not semantic categories.
+- [SFX_MATCHING_TEMPLATE.md](SFX_MATCHING_TEMPLATE.md): sound matching report format.
+- [FONT_INDEX.csv](FONT_INDEX.csv): font metadata and file/license status.
+- [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md): typography selection and font-rights workflow.
+- [FONTS/README.md](FONTS/README.md): font file inclusion and organization policy.
+- [QC_REPORT.md](QC_REPORT.md): collection QC and limitations.
 
 ## Readiness
 
-The repository is operational for inventory lookup and manual audition. All 94 WAVs passed the documented technical checks and the preview-to-WAV waveform alignment check. Semantic identification/tagging and licensing/provenance review remain pending. Assistants must preserve this distinction and must not claim full semantic QC or rights clearance.
+Sound collection: operational/inventory-ready; semantic catalog and licensing/provenance review pending. Font collection: structure and index scaffold ready; actual font assets and license verification pending. Do not claim full semantic sound annotation, complete font catalog, or rights clearance until reviewed.

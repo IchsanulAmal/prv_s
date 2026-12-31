@@ -45,3 +45,20 @@ The MotionEditz archive is recorded as a reference source for typography discove
 8. Verify the file path, file integrity, and render behavior before marking it locally available.
 
 See [FONT_LIBRARY_GUIDE.md](../FONT_LIBRARY_GUIDE.md) and [AGENTS.md](../AGENTS.md) for the complete workflow.
+
+
+## Preliminary public-license research (2027-01-01)
+
+The following upstream references identify open-font licensing for the named families, but they do not by themselves prove that every binary in the downloaded archive is byte-for-byte or release-identical to the upstream distribution. Keep each archive record's permission fields as `unknown` until the exact file/version and its accompanying notice are matched.
+
+| Family in archive | Upstream evidence | Intake decision |
+|---|---|---|
+| Poppins | Google Fonts upstream metadata identifies the Poppins project and Open Font License (OFL); see https://github.com/google/fonts/blob/main/ofl/poppins/upstream_info.md | Strong candidate for OFL-licensed family; exact archive file/version and notice still need matching. |
+| Montserrat | Adobe Fonts identifies Montserrat as an open-source Google font family; see https://fonts.adobe.com/fonts/montserrat | Open-source family evidence found; exact archive file/version and license notice still need matching. |
+| Bebas Neue | Dharma Type's upstream repository states Bebas Neue v1.xxx and v2.000 are licensed under SIL OFL 1.1; see https://github.com/dharmatype/Bebas-Neue/blob/master/README.md | Strong candidate for OFL-licensed family; distinguish Bebas (not Neue), Bebas Neue Pro, and other derivatives. Exact archive file/version and notice still need matching. |
+
+Important:
+- This is a family-level research lead, not a legal clearance of the downloaded copies.
+- Do not change `commercial_use`, `embedding_permission`, `redistribution_permission`, or `modification_permission` from `unknown` based solely on a family name.
+- Do not upload binaries to this public repository until the exact license text and required notices for the exact file are confirmed.
+- A font's ability to be used in a rendered video/image is not the same as permission to redistribute the font binary.

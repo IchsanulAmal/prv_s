@@ -28,3 +28,19 @@ Repository text access does not guarantee binary WAV playback. The AI tool must 
 ## Visual-to-audio matching and fallback policy
 
 All supported assistants should follow the matching workflow in [AGENTS.md](AGENTS.md) when selecting sound effects for generated video or motion. The `prv_s` repository is always the first source. The assistant should inspect the visual action and timing, then make up to three meaningfully different matching passes (literal action, acoustic character, and edit/timing role). Only after those attempts fail should it search other authorized repositories or reputable external sound libraries. External assets must be accompanied by source and license/attribution information where available. Never silently use an unrelated sound or assume an asset is commercially reusable.
+
+
+## Search and matching data files
+
+- [SFX_INDEX.csv](SFX_INDEX.csv): filename and source inventory.
+- [SFX_METADATA.csv](SFX_METADATA.csv): semantic descriptions; blank or pending fields are unknown.
+- [SFX_TECHNICAL_ANALYSIS.csv](SFX_TECHNICAL_ANALYSIS.csv): measured signal features. Measurements are not semantic labels.
+- [SFX_TECHNICAL_GROUPS.csv](SFX_TECHNICAL_GROUPS.csv): coarse technical similarity buckets, not sound categories.
+- [SFX_PREVIEW_MAP.csv](SFX_PREVIEW_MAP.csv): calculated preview timestamps; spot-check sync before relying on frame-accurate placement.
+- [SFX_TAGS.csv](SFX_TAGS.csv): bilingual search synonyms. These are a vocabulary only; do not assign a tag to a clip without auditioning it.
+- [SFX_MATCHING_TEMPLATE.md](SFX_MATCHING_TEMPLATE.md): recommended result format.
+- [QC_REPORT.md](QC_REPORT.md): current validation and release limitations.
+
+## Readiness
+
+The repository structure and technical inventory are ready for search workflows. Semantic tagging and exact preview synchronization are not certified until clips are auditioned and the preview map is checked against the actual MP3 waveform. An AI assistant must disclose these limits and must not claim full semantic QC.

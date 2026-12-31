@@ -56,3 +56,12 @@ When the user asks to add sound to a generated video, animation, motion graphic,
 
 ## When no suitable clip exists
 Tell the user that no matching clip was found. Do not silently substitute an unrelated effect or generate a replacement unless the user asks.
+
+
+## Search assets and QC
+- Use `SFX_INDEX.csv` for the file inventory and `SFX_METADATA.csv` for verified semantic descriptors only.
+- `SFX_TAGS.csv` is a bilingual synonym vocabulary, not a clip-to-tag mapping. Do not assign its concepts to a clip without auditioning.
+- `SFX_TECHNICAL_ANALYSIS.csv` may be available as a conversation attachment; `SFX_TECHNICAL_QC.csv` summarizes technical checks. Signal measurements and `SFX_TECHNICAL_GROUPS.csv` are not sound-identity labels.
+- `SFX_PREVIEW_MAP.csv` contains calculated preview offsets. Spot-check the MP3 waveform before frame-accurate use.
+- Use `SFX_MATCHING_TEMPLATE.md` to report candidate comparisons and final placement.
+- Consult `QC_REPORT.md` for readiness. Do not claim semantic catalog completion or verified preview sync while their statuses remain pending.

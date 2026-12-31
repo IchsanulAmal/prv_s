@@ -108,3 +108,15 @@ Corrections made:
 - The archive's separate legacy BEBAS___.TTF has no embedded license string; its rights remain unknown.
 - These findings are file-specific and do not apply automatically to other versions or similarly named font files.
 - No font binaries were uploaded. OFL license/copyright notices must accompany any future redistribution of those exact OFL files.
+
+
+## 9. Final repository tree and readiness check — 2027-01-01
+- Queried the complete recursive Git tree for the default branch; GitHub returned 126 tree entries and did not mark the response truncated.
+- Confirmed exactly 94 numbered WAV blobs are present, from WAV/SFX_001.wav through WAV/SFX_094.wav.
+- Confirmed FONT_INDEX.csv is present and contains 126 metadata rows plus its header (verified by re-fetch after update).
+- The repository tree check confirms paths and blob presence, not fresh decoding or listening of all binary audio files.
+- SFX semantic descriptions remain pending human audition; do not fabricate sound labels from filenames, waveform statistics, or technical similarity groups.
+- SFX recording provenance/licensing remains pending.
+- Font license status is file-specific: 18 Poppins and 1 Montserrat Bold records have embedded SIL OFL 1.1 evidence; the BebasNeue.otf record has an embedded Dharma Type EULA with redistribution/modification restrictions; the separate legacy Bebas TTF and other font records remain unverified.
+- No font binaries are stored in the public repository.
+- **Operational disposition:** ready for repository-first SFX inventory/preview lookup and indexed font metadata discovery. Not fully production-cleared for semantic SFX matching or font binary delivery until the remaining audition and rights checks are completed.

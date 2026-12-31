@@ -28,11 +28,11 @@ Use [SFX_INDEX.csv](SFX_INDEX.csv) for inventory and [SFX_METADATA.csv](SFX_META
 
 ## Font and typography workflow
 
-Use [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md) and [FONT_INDEX.csv](FONT_INDEX.csv) as the primary font collection references. Check that a listed font file actually exists before recommending it as locally available. Search by role (display/title, body, subtitle/caption, UI/label), style/mood, weight, width, language/script coverage, readability, and compatibility with the target editing software.
+Use [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md) and [FONT_INDEX.csv](FONT_INDEX.csv) as the primary font discovery/reference sources. Current MotionEditz archive status is REFERENCE_ACTIVE / LICENSE_UNVERIFIED; its 126 font binaries are not stored in this repository. Check that a listed font file actually exists before recommending it as locally available. Metadata can guide candidate discovery, but does not establish installation, commercial-use, embedding, or redistribution rights. Search by role (display/title, body, subtitle/caption, UI/label), style/mood, weight, width, language/script coverage, readability, and compatibility with the target editing software.
 
 For each video/motion brief, recommend a coherent typography system where useful: title/display face, supporting/body face, optional accent face, available weights, hierarchy, and fallback fonts. Consider platform, audience, visual mood, screen dimensions, reading distance, time on screen, background contrast, and animation. Verify actual rendering and legibility at final size when possible; otherwise state that it is a design recommendation, not a render-tested result.
 
-Never upload or redistribute font binaries unless the exact license permits it. Record source, license, commercial-use, embedding, and redistribution permissions. If rights are unclear, list an official source link and mark the record pending; do not add the binary. Preserve license and attribution files.
+Never upload or redistribute font binaries unless the exact license permits it. For the MotionEditz archive, retain reference-only status until exact rights are verified. Record source, license, commercial-use, embedding, and redistribution permissions. If rights are unclear, list an official source link and mark the record pending; do not add the binary. Preserve license and attribution files.
 
 ## Search data files
 

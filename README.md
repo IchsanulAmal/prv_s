@@ -4,7 +4,7 @@ A repository-first creative reference library for **sound effects (SFX)** and **
 
 ## Asset rights gate
 
-Check [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv) and [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md) before selecting assets. Pending SFX and font records are still available for AI search, creative-reference use, and recommendations; SFX may be auditioned; their rights must be disclosed as unverified. The 94 TikTok-extracted SFX clips and 126 font metadata records are intentionally retained and available for AI discovery/recommendation at the user's request. If a Pending asset is proposed for public, client, advertising, or monetized publication, explain the rights uncertainty and obtain the user's informed decision or permission evidence. Pending is not a finding that an asset is illegal or a claim that it is cleared.
+Check [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv) and [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md) before selecting assets. Pending SFX and font records are still available for AI search, creative-reference use, and recommendations; SFX may be auditioned; their rights must be disclosed as unverified. The 94 TikTok-extracted SFX clips and 126 font metadata records are intentionally retained and available for AI discovery/recommendation at the user's request. Pending assets may be recommended for creative and commercial-project planning. Before final public, client, advertising, or monetized publication, disclose rights uncertainty and let the user decide or seek permission. Pending is not a finding that an asset is illegal or a claim that it is cleared.
 
 ## Collections and current readiness
 

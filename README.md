@@ -21,7 +21,7 @@ GitHub may display the MP3 as a downloadable file rather than an inline audio pl
 
 All individual WAV files are stored in the [WAV folder](WAV/), numbered from `SFX_001.wav` to `SFX_094.wav`.
 
-The [MANIFEST.txt](MANIFEST.txt) lists each final filename, its source clip, duration, and the duplicate copies that were removed.
+The [MANIFEST.txt](MANIFEST.txt) lists each final filename, its source clip, duration, and the duplicate copies that were removed. The machine-readable [SFX_INDEX.csv](SFX_INDEX.csv) provides the same per-file index in CSV format for scripts and automated workflows.
 
 ## Download and use
 

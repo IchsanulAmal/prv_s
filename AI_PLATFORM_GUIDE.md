@@ -1,6 +1,10 @@
 # AI platform integration guide
 
-This guide explains how to make AI assistants use the `prv_s` creative asset library. The canonical policy is in [AGENTS.md](AGENTS.md); platform-specific files repeat or point to those rules.
+This guide explains how to make AI assistants use the `prv_s` creative asset library. The canonical policy is in [AGENTS.md](AGENTS.md), with the production gate in [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md) and per-file decisions in [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv); platform-specific files repeat or point to those rules.
+
+## Asset rights gate
+
+Before recommending or using an asset in a public, client, advertising, or monetized video, check [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv) and follow [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md). Use only Approved or Approved-with-conditions assets and follow their conditions. Pending assets are blocked from public-facing deliverables; Restricted assets may be used only within their documented permission. Distinguish rendered-video use from source-file redistribution. If a suitable cleared asset is unavailable, explain the gap and use a verified alternative.
 
 ## Repository-first policy
 
@@ -28,7 +32,7 @@ Use [SFX_INDEX.csv](SFX_INDEX.csv) for inventory and [SFX_METADATA.csv](SFX_META
 
 ## Font text and typography workflow
 
-Use [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md), [FONT_INDEX.csv](FONT_INDEX.csv), and [FONTS/README.md](FONTS/README.md). Current MotionEditz archive status is **REFERENCE_ACTIVE / LICENSE_UNVERIFIED**: 126 TTF/OTF files were detected, but the binaries are not stored in this repository and `FONT_INDEX.csv` currently contains only its header. Do not claim that individual archive families/styles are searchable from the repository, installed, locally available, or render-tested.
+Use [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md), [FONT_INDEX.csv](FONT_INDEX.csv), and [FONTS/README.md](FONTS/README.md). Current MotionEditz archive status: 126 file-level metadata records are indexed; binaries are not stored. Eighteen Poppins files and one Montserrat Bold file have embedded SIL OFL 1.1 evidence (`Approved-with-conditions`); the archive's BebasNeue.otf is `Restricted` under its embedded Dharma Type EULA; the legacy Bebas TTF and remaining records are `Pending`. Check the rights register before selecting fonts. Do not claim font binaries are installed, locally available, or render-tested.
 
 If no suitable or sufficiently verified candidate exists in `prv_s`, search other user-authorized repositories and authoritative official sources such as the font author's or foundry's website. Compare design suitability, language/script coverage, software compatibility, and documented rights. State source, exact license, commercial-use, embedding, redistribution, modification, and attribution terms where available. Do not assume free download or third-party repository presence grants permission.
 
@@ -44,7 +48,9 @@ If no suitable or sufficiently verified candidate exists in `prv_s`, search othe
 - [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md): typography selection and font-rights workflow.
 - [FONTS/README.md](FONTS/README.md): font intake status and binary inclusion policy.
 - [QC_REPORT.md](QC_REPORT.md): QC results and known limitations.
+- [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md): public-production rights gate.
+- [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv): per-file rights decisions.
 
 ## Readiness
 
-SFX: operational/inventory-ready; semantic catalog and licensing/provenance review pending. Fonts: reference workflow active; MotionEditz source/count recorded; file-level index not populated; binaries and license verification pending. Do not claim complete semantic SFX annotation, complete font catalog, or rights clearance until checks pass.
+SFX: inventory/preview-ready; semantic catalog and source-rights review pending; all 94 SFX records are Pending in the rights register. Fonts: 126 metadata records indexed; 19 exact files are Approved-with-conditions under embedded OFL evidence, one is Restricted under an embedded EULA, and remaining records are Pending; binaries are not stored. Do not claim full collection clearance.

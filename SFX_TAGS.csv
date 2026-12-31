@@ -1,0 +1,21 @@
+tag_id,concept_en,concept_id,synonyms_en,synonyms_id,search_intent,assign_to_clip
+T001,impact,benturan,hit;impact;thud;slam;collision,benturan;hantaman;tabrakan;gedebuk,Sound with a distinct collision or strike; assign only after audition,no
+T002,whoosh,desiran,whoosh;swoosh;swish;air rush,desiran;hembusan;seretan udara,Air movement or fast transition sound; assign only after audition,no
+T003,mechanical,mekanis,machine;motor;gear;mechanism,mesin;motor;roda gigi;mekanisme,Mechanical source or mechanism; assign only after audition,no
+T004,electronic,elektronik,electronic;digital;UI;interface;beep,elektronik;digital;antarmuka;notifikasi;beep,Electronic or interface sound; assign only after audition,no
+T005,friction,gesekan,scrape;rub;grind;drag;friction,gesekan;seretan;gosokan;gerusan,Surface contact or friction; assign only after audition,no
+T006,liquid,cairan,water;splash;drip;pour;liquid,air;cipratan;tetes;tuang;cairan,Liquid movement; assign only after audition,no
+T007,organic,organik,animal;bird;human;breath;body,hewan;burung;manusia;napas;tubuh,Living organism or body sound; assign only after audition,no
+T008,ambience,ambience,ambient;atmosphere;room tone;environment,ambien;suasana;atmosfer;lingkungan,Continuous environmental bed; assign only after audition,no
+T009,wind,angin,wind;gust;breeze;airflow,angin;hembusan;aliran udara,Wind or airflow; assign only after audition,no
+T010,fire,api,fire;flame;burn;crackle,api;nyala;terbakar;gemeretak,Fire or burning texture; assign only after audition,no
+T011,footstep,langkah kaki,footstep;steps;walking;running,langkah kaki;berjalan;berlari,Foot contact and gait; assign only after audition,no
+T012,cloth, kain,cloth;fabric;clothing;rustle,kain;tekstil;pakaian;gemerisik,Material or clothing movement; assign only after audition,no
+T013,metal,logam,metal;steel;iron;clang;ring,logam;besi;baja;dentang;berdering,Metallic resonance or contact; assign only after audition,no
+T014,wood,kayu,wood;wooden;knock;creak,kayu;ketukan;derit kayu,Wooden contact or resonance; assign only after audition,no
+T015,glass,kaca,glass;crystal;shatter;clink,kaca;kristal;pecah;gemerincing,Glass-like resonance or breakage; assign only after audition,no
+T016,energy,power,energy;magic;charge;surge,energi;magis;pengisian;lonjakan,Stylized energy effect; assign only after audition,no
+T017,transition,transisi,transition;stinger;reveal;swipe,transisi;penanda;pengungkapan;usap,Edit transition or accent; assign only after audition,no
+T018,texture,tekstur,texture;noise;static;grain;rumble,tekstur;derau;noise;gemuruh,Non-specific texture descriptor; assign only after audition,no
+T019,voice, suara,voice;vocal;shout;whisper;talk,suara;vokal;teriak;bisik;bicara,Human vocal content; assign only after audition,no
+T020,vehicle,kendaraan,vehicle;car;engine;motorcycle;traffic,kendaraan;mobil;mesin;motor;lalu lintas,Vehicle or transport sound; assign only after audition,no

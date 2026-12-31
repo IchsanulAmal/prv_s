@@ -2,9 +2,9 @@
 
 ## Current operating mode
 
-**REFERENCE_ACTIVE / LICENSE_UNVERIFIED / INDEX_NOT_POPULATED**
+**METADATA_INDEXED / LICENSE_UNVERIFIED / BINARIES_NOT_STORED**
 
-The MotionEditz archive is recorded as a reference source for typography discovery. Its 126 TTF/OTF binaries are not stored in this repository. The repository's `FONT_INDEX.csv` currently contains only its header; individual family/style records have not yet been committed. Therefore AI assistants must not claim that the 126 fonts are searchable by name through the repository index.
+The MotionEditz archive is recorded as a reference source for typography discovery. Metadata for all 126 TTF/OTF files has been extracted from the user-provided ZIP and committed to `FONT_INDEX.csv`. The font binaries themselves are not stored in this repository. Records are marked `metadata_only_license_pending`; permission fields remain `unknown`, and `file_path` is blank. AI assistants may search the indexed family/style metadata, but must not claim the font files are available from this repository.
 
 ## Archive source and intake facts
 
@@ -22,7 +22,7 @@ The MotionEditz archive is recorded as a reference source for typography discove
 
 - General typography guidance and font discovery strategy.
 - Recording the archive's stated source and file count.
-- Using individual metadata only after it has actually been added to `FONT_INDEX.csv`.
+- Searching the 126 extracted family/style metadata records in `FONT_INDEX.csv`.
 - Searching other user-authorized repositories and authoritative official sources when the local index has no suitable or sufficiently verified candidate.
 - Comparing candidates for visual fit, language coverage, software compatibility, and documented rights.
 
@@ -36,8 +36,8 @@ The MotionEditz archive is recorded as a reference source for typography discove
 ## Before adding font metadata or binaries
 
 1. Extract exact family, style, weight, format, and version from the source font file; do not guess from filenames.
-2. Add one record per font file/style to `../FONT_INDEX.csv`, with `file_path` blank while the binary is absent.
-3. Use `metadata_only_license_pending` while rights remain unverified; leave permission fields unknown.
+2. Metadata records for all 126 archive font files are now present in `../FONT_INDEX.csv`; correct or enrich them only from source evidence.
+3. Keep `metadata_only_license_pending` while rights remain unverified; leave permission fields unknown.
 4. Obtain authoritative license evidence from the font author/foundry or another reliable rights holder.
 5. Record commercial use, embedding, redistribution, modification, and attribution terms separately.
 6. Preserve required license/copyright/OFL/attribution documents.

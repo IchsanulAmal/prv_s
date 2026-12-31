@@ -11,9 +11,10 @@ This repository is the primary source of truth for the user's reusable sound-eff
 5. Read `QC_REPORT.md` for known validation limitations.
 
 ## Asset rights gate
-- Before recommending or using any asset in a public, client, advertising, or monetized video, check `ASSET_RIGHTS_REGISTER.csv` and follow `ASSET_RIGHTS_POLICY.md`.
-- Use only `Approved` or `Approved-with-conditions` assets for public-facing deliverables, and satisfy all recorded conditions.
-- `Pending` assets are blocked from public/client/advertising/monetized output until exact-file rights are verified. `Restricted` assets may be used only within the specific permissions recorded; never redistribute prohibited source files.
+- Before selecting assets, check `ASSET_RIGHTS_REGISTER.csv` and follow `ASSET_RIGHTS_POLICY.md`.
+- `Pending` assets remain searchable and may be auditioned, described when actually inspected, compared, and recommended as creative references. The 94 TikTok-extracted SFX clips must remain available to AI discovery/recommendation as requested by the user.
+- Clearly disclose unverified rights whenever recommending a Pending asset. Do not describe it as royalty-free, copyright-free, licensed, or commercially cleared.
+- If a Pending asset is proposed for a public, client, advertising, or monetized deliverable, explain the rights uncertainty and obtain the user's informed decision or permission evidence; never silently claim it is cleared. `Restricted` assets may be used only within documented permissions; never redistribute prohibited source files.
 - Distinguish use of a font in rendered video from redistribution of the font binary. Never infer rights from free download availability, filename, metadata alone, or a family-level license.
 - If no cleared suitable asset exists, explain the gap and use a verified alternative; do not silently use a pending asset.
 

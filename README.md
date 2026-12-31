@@ -2,6 +2,10 @@
 
 A repository-first creative reference library for **sound effects (SFX)** and **font text / typography** used in video editing, animation, motion graphics, and related creative work.
 
+## Asset rights gate
+
+Before using any asset in a public, client, advertising, or monetized video, check [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv) and follow [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md). Only Approved or Approved-with-conditions assets may be selected, with all conditions followed. Pending assets are not cleared for public production; Restricted assets have limited permissions. This is a precautionary status, not a finding that an asset is illegal.
+
 ## Collections and current readiness
 
 - **SFX:** 94 WAV clips are indexed and technically checked. Preview alignment passed for all 94 clips. Semantic identification still requires listening; source-recording rights/provenance are not fully verified.
@@ -28,9 +32,14 @@ This repository is the first place AI assistants should search. If no suitable o
 - 126 TTF/OTF files were detected in the ZIP; the binaries are not committed here.
 - The archive contained no standalone license/readme/attribution document. Personal-use/demo wording in some filenames is a warning, not a grant of rights.
 - `FONT_INDEX.csv` contains 126 file-level metadata records. Searchable metadata does not mean the binary is available in this repository.
-- See [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md) and [FONTS/README.md](FONTS/README.md).
+- See [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md), [FONTS/README.md](FONTS/README.md), and the [asset rights register](ASSET_RIGHTS_REGISTER.csv).
 
 AI assistants may search the 126 metadata records. For the exact Poppins and Montserrat files whose embedded metadata states SIL OFL 1.1, follow the OFL terms and preserve required notices. The BebasNeue.otf file in this archive embeds a separate Dharma Type EULA; do not redistribute or modify it without permission. All other font permissions remain unknown unless the individual record says otherwise. Do not claim font binaries are installed, locally available, or render-tested. Never add font binaries to this public repository without explicit redistribution permission.
+
+## Rights and production files
+
+- [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md): status definitions and production gate.
+- [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv): per-file rights tracking for 94 SFX clips and 126 font files.
 
 ## AI assistant workflow
 

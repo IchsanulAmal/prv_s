@@ -4,7 +4,7 @@
 
 The font text/typography collection is a first-choice reference workflow for video, animation, motion graphics, social content, titles, subtitles, captions, lower thirds, labels, and UI overlays.
 
-Current status: **REFERENCE_ACTIVE / LICENSE_UNVERIFIED / INDEX_NOT_POPULATED** for the MotionEditz archive. The ZIP contained 126 TTF/OTF files, but the binaries are not stored in this repository, no standalone license documentation was supplied, and `FONT_INDEX.csv` currently contains only its header. The archive's source and file count are recorded, but its individual font families/styles are not yet searchable through the repository index.
+Current status: **REFERENCE_ACTIVE / PARTIALLY_LICENSE_VERIFIED / METADATA_INDEXED** for the MotionEditz archive. The ZIP contained 126 TTF/OTF files; file-level metadata is indexed in `FONT_INDEX.csv`, but the binaries are not stored in this repository.
 
 ## Start here
 
@@ -18,7 +18,7 @@ Current status: **REFERENCE_ACTIVE / LICENSE_UNVERIFIED / INDEX_NOT_POPULATED** 
 
 1. Understand the brief: content genre, audience, brand personality, platform, target aspect ratio, resolution, and visual mood.
 2. Identify text roles: display/title, subtitle/caption, body/supporting copy, lower third, data/UI label, and optional accent.
-3. Search the local index first. Filter by role/category, mood, weight, width, readability, language/script coverage, format/software compatibility, and verified rights.
+3. Search the local index first. Filter by role/category, mood, weight, width, readability, language/script coverage, format/software compatibility, and rights evidence. Pending fonts remain valid creative candidates, including for commercial-project planning, when clearly labeled as unverified.
 4. If the index has no usable record, say so and search other user-authorized repositories and authoritative official sources (for example, the font author's or foundry's website).
 5. Compare candidates and recommend a coherent system: usually one display family plus one supporting family, or one versatile family with suitable weights.
 6. Explain hierarchy: title, subtitle, body, caption, emphasis, and fallback fonts.
@@ -33,7 +33,7 @@ Current status: **REFERENCE_ACTIVE / LICENSE_UNVERIFIED / INDEX_NOT_POPULATED** 
 - Check commercial use, embedding, redistribution, modification, and attribution separately.
 - Never add font binaries unless the exact license permits redistribution in this repository.
 - Preserve license files, copyright notices, OFL text, and required attribution.
-- If rights are unclear, leave `file_path` blank and mark the record `license_pending` or `metadata_only_license_pending`.
+- If rights are unclear, leave `file_path` blank and retain the appropriate pending status. This does not prevent AI from searching, comparing, or recommending the font as a creative candidate; disclose uncertainty before final publication.
 - Do not repackage, subset, convert, modify, or rename font files unless the license allows it and the user approves.
 - Public repository visibility does not override font licenses.
 

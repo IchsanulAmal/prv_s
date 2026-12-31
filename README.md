@@ -21,7 +21,7 @@ GitHub may display the MP3 as a downloadable file rather than an inline audio pl
 
 All individual WAV files are stored in the [WAV folder](WAV/), numbered from `SFX_001.wav` to `SFX_094.wav`.
 
-The [MANIFEST.txt](MANIFEST.txt) lists each final filename, its source clip, duration, and the duplicate copies that were removed. The machine-readable [SFX_INDEX.csv](SFX_INDEX.csv) provides the basic per-file index. The new [SFX_METADATA.csv](SFX_METADATA.csv) is the structured acoustic-metadata catalog; its sound-description fields are intentionally pending audition and must be filled only after listening to each WAV.
+The [MANIFEST.txt](MANIFEST.txt) lists each final filename, its source clip, duration, and duplicate copies removed. [SFX_INDEX.csv](SFX_INDEX.csv) provides the basic index. [SFX_METADATA.csv](SFX_METADATA.csv) holds semantic metadata fields; blank/pending fields must not be guessed. [SFX_TECHNICAL_ANALYSIS.csv](SFX_TECHNICAL_ANALYSIS.csv) contains signal measurements, while [SFX_TECHNICAL_GROUPS.csv](SFX_TECHNICAL_GROUPS.csv) contains technical similarity buckets only. [SFX_PREVIEW_MAP.csv](SFX_PREVIEW_MAP.csv) maps preview positions, pending spot-check. [SFX_TAGS.csv](SFX_TAGS.csv) is a bilingual synonym taxonomy and does not assign tags to clips. [SFX_MATCHING_TEMPLATE.md](SFX_MATCHING_TEMPLATE.md) standardizes matching reports. See [QC_REPORT.md](QC_REPORT.md) for validation status.
 
 ## Download and use
 
@@ -53,6 +53,14 @@ prv_s/
 │   ├── SFX_002.wav
 │   └── ... SFX_094.wav
 ├── MANIFEST.txt
+├── SFX_INDEX.csv
+├── SFX_METADATA.csv
+├── SFX_TECHNICAL_ANALYSIS.csv
+├── SFX_TECHNICAL_GROUPS.csv
+├── SFX_PREVIEW_MAP.csv
+├── SFX_TAGS.csv
+├── SFX_MATCHING_TEMPLATE.md
+├── QC_REPORT.md
 ├── SFX_Preview_All.mp3
 └── README.md
 ```

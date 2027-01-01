@@ -9,10 +9,10 @@ Follow the canonical repository-wide rules in `AGENTS.md`. This public repositor
 - Verify file presence before claiming an asset is locally available.
 
 ## SFX
-Do not infer sound meaning from filenames, duration, or technical similarity groups. Do not claim to have listened unless audio was actually inspected. Label unauditioned candidates as unverified. Preserve WAV masters.
+Build a visual cue sheet before selecting sounds. Semantic action/object match is mandatory and comes before acoustic character and timing. A clip that only fits duration but depicts the wrong action must be rejected. Typing requires typing/keystroke texture; click/tap requires a discrete click; checkbox/checkmark needs a relevant tick/confirmation; progress/status UI needs a restrained update cue or silence. Audition every finalist; never infer meaning from filenames, duration, waveforms, or technical groups. If unheard, mark unverified. Prefer silence to an unrelated effect. Preserve WAV masters.
 
 ## Fonts
-The MotionEditz archive is reference-only with unverified rights; its 126 font binaries are not stored here, and `FONT_INDEX.csv` currently contains only its header. Do not claim those fonts are locally available. Never upload or redistribute a font binary without an exact license permitting it. Check commercial use, embedding, redistribution, modification, and attribution separately.
+Use FONT_INDEX.csv as metadata discovery only; the MotionEditz font binaries are not stored here. Do not claim local availability or clearance without evidence. Establish one coherent type system per project: one primary family with deliberate weights and at most one secondary family for a distinct role. Map title, heading, body, caption/subtitle, and UI/data roles to fixed families/weights/sizes and reuse them across scenes. Do not pick a new font per scene for decoration. Check legibility, Indonesian glyph coverage, exact file availability, and license permissions. Never upload or redistribute a font binary without an exact license permitting it.
 
 ## Fallback and changes
 Search `prv_s` first. If no suitable or sufficiently verified asset exists, search other user-authorized repositories and authoritative official sources. State source and license terms; do not assume a free download grants rights. Preserve originals. Make repository changes only when explicitly requested or approved. Public visibility does not grant reuse rights.

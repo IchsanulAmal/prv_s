@@ -19,12 +19,12 @@ For both sound effects and font text/typography, search `prv_s` first and verify
 | Windsurf | [`.windsurfrules`](.windsurfrules) | Root-level rules file; support can vary by version. |
 | Cline | [`.clinerules/01-prv-s.md`](.clinerules/01-prv-s.md) | Workspace rule file; verify current settings. |
 | Continue | [`.continue/rules/prv-s.md`](.continue/rules/prv-s.md) | Project rule; verify rules are enabled. |
-| Claude Code | [`CLAUDE.md`](CLAUDE.md) | Reads project instructions when repository is opened as a Claude Code project. |
-| Gemini / Antigravity | [`GEMINI.md`](GEMINI.md) | Keep repository open as the workspace; confirm workspace instructions are loaded. |
+| Claude Code | [`CLAUDE.md`](CLAUDE.md) and [`.claude/skills/motion-design-pro/SKILL.md`](.claude/skills/motion-design-pro/SKILL.md) | Project instructions plus an auto-discoverable/invocable Agent Skill (`/motion-design-pro`). |
+| Gemini CLI / Antigravity | [`GEMINI.md`](GEMINI.md) and [`.agents/skills/motion-design-pro/SKILL.md`](.agents/skills/motion-design-pro/SKILL.md) | Shared Agent Skill in the interoperable `.agents/skills/` path; verify discovery in Gemini CLI with `/skills list`, or invoke `/motion-design-pro` in Antigravity. |
 | General agents | [`AGENTS.md`](AGENTS.md) | Shared rules for tools supporting the AGENTS.md convention. |
 | ChatGPT | [`CHATGPT_INSTRUCTIONS.md`](CHATGPT_INSTRUCTIONS.md) and [`skill.md`](skill.md) | Operational SFX/font selection skill plus ChatGPT project setup notes; not automatically loaded into every ordinary chat by GitHub connection alone. |
 
-For tools that do not automatically read these files, open the repository as the project/workspace and configure project instructions to read `AGENTS.md`.
+For tools that do not automatically read these files, open the repository as the project/workspace and configure project instructions to read `AGENTS.md`. The shared skill is deliberately duplicated only into the platform-recognized skill locations: `.agents/skills/motion-design-pro/SKILL.md` (Gemini CLI and Antigravity) and `.claude/skills/motion-design-pro/SKILL.md` (Claude Code). Keep both copies synchronized with the root `skill.md` when the canonical workflow changes.
 
 ## Sound-effect workflow
 
@@ -48,7 +48,9 @@ If no suitable or sufficiently verified candidate exists in prv_s, search other 
 - [SFX_PREVIEW_MAP.csv](SFX_PREVIEW_MAP.csv): waveform-validated preview offsets.
 - [SFX_TECHNICAL_GROUPS.csv](SFX_TECHNICAL_GROUPS.csv): technical similarity buckets, not semantic categories.
 - [SFX_MATCHING_TEMPLATE.md](SFX_MATCHING_TEMPLATE.md): sound matching report format.
-- [skill.md](skill.md): end-to-end motion-design SFX and typography selection skill, including semantic SFX gates and consistent type-system rules.
+- [skill.md](skill.md): canonical end-to-end motion-design SFX and typography selection skill.
+- [`.agents/skills/motion-design-pro/SKILL.md`](.agents/skills/motion-design-pro/SKILL.md): Agent Skills-standard adapter for Gemini CLI and Antigravity.
+- [`.claude/skills/motion-design-pro/SKILL.md`](.claude/skills/motion-design-pro/SKILL.md): Claude Code project skill adapter.
 - [FONT_INDEX.csv](FONT_INDEX.csv): font metadata schema; currently header-only.
 - [FONT_LIBRARY_GUIDE.md](FONT_LIBRARY_GUIDE.md): typography selection and font-rights workflow.
 - [FONTS/README.md](FONTS/README.md): font intake status and binary inclusion policy.

@@ -43,7 +43,7 @@ AI assistants may search the 126 metadata records. For the exact Poppins and Mon
 
 ## AI assistant workflow
 
-Read [AGENTS.md](AGENTS.md) first, then [AI_PLATFORM_GUIDE.md](AI_PLATFORM_GUIDE.md) and the relevant SFX/font guide. Platform entry points include [CHATGPT_INSTRUCTIONS.md](CHATGPT_INSTRUCTIONS.md), [CLAUDE.md](CLAUDE.md), [GEMINI.md](GEMINI.md), and editor-specific rules.
+Read [AGENTS.md](AGENTS.md) first, then [AI_PLATFORM_GUIDE.md](AI_PLATFORM_GUIDE.md) and the relevant SFX/font guide. Platform entry points include [CHATGPT_INSTRUCTIONS.md](CHATGPT_INSTRUCTIONS.md), [CLAUDE.md](CLAUDE.md), [GEMINI.md](GEMINI.md), and editor-specific rules. The Motion Design Pro Agent Skill is installed at [`.agents/skills/motion-design-pro/SKILL.md`](.agents/skills/motion-design-pro/SKILL.md) for Gemini CLI/Antigravity and [`.claude/skills/motion-design-pro/SKILL.md`](.claude/skills/motion-design-pro/SKILL.md) for Claude Code. See [AI_PLATFORM_GUIDE.md](AI_PLATFORM_GUIDE.md) for discovery and invocation steps.
 
 Search order:
 1. Search `prv_s` and verify the asset record and file presence.

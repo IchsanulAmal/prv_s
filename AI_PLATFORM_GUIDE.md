@@ -1,6 +1,6 @@
 # AI platform integration guide
 
-This guide explains how to make AI assistants use the `prv_s` creative asset library. The canonical policy is in [AGENTS.md](AGENTS.md), with the production gate in [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md) and per-file decisions in [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv); platform-specific files repeat or point to those rules.
+This guide explains how to make AI assistants use the `prv_s` creative asset library. The canonical policy is in [AGENTS.md](AGENTS.md), with the production gate in [ASSET_RIGHTS_POLICY.md](ASSET_RIGHTS_POLICY.md) and per-file decisions in [ASSET_RIGHTS_REGISTER.csv](ASSET_RIGHTS_REGISTER.csv); platform-specific entry files point to those rules. The maintained integrations in this repository are ChatGPT, Claude Code, Gemini CLI, and Google Antigravity; adapters for other platforms are intentionally not maintained.
 
 ## Asset rights gate
 
@@ -14,11 +14,6 @@ For both sound effects and font text/typography, search `prv_s` first and verify
 
 | Platform | Instruction file | Notes |
 |---|---|---|
-| GitHub Copilot | [`.github/copilot-instructions.md`](.github/copilot-instructions.md) | Repository custom instructions for supported Copilot experiences. |
-| Cursor | [`.cursor/rules/prv-s.mdc`](.cursor/rules/prv-s.mdc) | Project rule configured to apply always. |
-| Windsurf | [`.windsurfrules`](.windsurfrules) | Root-level rules file; support can vary by version. |
-| Cline | [`.clinerules/01-prv-s.md`](.clinerules/01-prv-s.md) | Workspace rule file; verify current settings. |
-| Continue | [`.continue/rules/prv-s.md`](.continue/rules/prv-s.md) | Project rule; verify rules are enabled. |
 | Claude Code | [`CLAUDE.md`](CLAUDE.md) and [`.claude/skills/motion-design-pro/SKILL.md`](.claude/skills/motion-design-pro/SKILL.md) | Project instructions plus an auto-discoverable/invocable Agent Skill (`/motion-design-pro`). |
 | Gemini CLI / Antigravity | [`GEMINI.md`](GEMINI.md) and [`.agents/skills/motion-design-pro/SKILL.md`](.agents/skills/motion-design-pro/SKILL.md) | Shared Agent Skill in the interoperable `.agents/skills/` path; verify discovery in Gemini CLI with `/skills list`, or invoke `/motion-design-pro` in Antigravity. |
 | General agents | [`AGENTS.md`](AGENTS.md) | Shared rules for tools supporting the AGENTS.md convention. |

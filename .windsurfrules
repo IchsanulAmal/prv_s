@@ -1,9 +1,0 @@
-# Windsurf project rules
-
-Follow the canonical rules in `AGENTS.md`. This public repository is the user's creative asset library for **sound effects (SFX) and font text/typography** for video, animation, and motion graphics.
-
-Read `README.md` and `AGENTS.md` first. For SFX, consult `SFX_INDEX.csv`, `SFX_METADATA.csv`, and `MANIFEST.txt`. Never infer sound identity from filenames or technical groups; do not claim to have auditioned audio unless it was actually inspected. Preserve WAV masters.
-
-For typography, consult `FONT_INDEX.csv`, `FONT_LIBRARY_GUIDE.md`, and `FONTS/README.md`. The MotionEditz archive is reference-only with unverified rights; its 126 font binaries are not stored here and the index is schema-only. Do not claim local availability or license clearance without evidence. Never redistribute font binaries without exact permission.
-
-Search `prv_s` first. If no suitable or sufficiently verified asset exists, search user-authorized repositories and authoritative official sources; record source and license terms. Preserve originals and attribution. Make repository changes only when explicitly requested or approved. Public visibility does not grant reuse rights.

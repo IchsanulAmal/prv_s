@@ -2,26 +2,35 @@
 
 Use this template for every video/audio matching task. Search the `prv_s` repository first.
 
-## 1. Visual breakdown
-| Time range | Visible action / event | Motion speed | Impact / intensity | Expected sound duration | Sound role |
+## 1. Visual breakdown — complete before searching
+| Time range / frame | Visible action and object | Implied source/material | Intended sound identity | Intensity / tone | Sound role |
 |---|---|---|---|---|---|
-| 00:00–00:00 | [describe only what is visible] | [slow/medium/fast] | [low/medium/high] | [short/long/continuous] | [one-shot/transition/ambience/layer] |
+| 00:00–00:00 | [e.g. fingers type on keyboard] | [keyboard / keys] | [typing / keystrokes] | [soft, fast, dry] | [synchronized action] |
 
-## 2. Search passes
-1. Literal action/object terms (English and Indonesian).
-2. Acoustic character: transient, tonal/noisy, low/high, sharp/soft, metallic/organic, dry/reverberant, rising/falling.
-3. Editing role: sync point, duration, intensity, tail, transition, ambience, layering.
+Do not begin with duration. Describe what the viewer sees and what sound that action should plausibly make. For abstract/UI scenes, state whether the intended sound is literal, interface-like, or stylized-but-relevant.
 
-Record exact query terms and files auditioned. Do not infer identity from filename, duration, or technical similarity group.
+## 2. Semantic search passes
+Search prv_s first. Record exact bilingual queries and clips actually auditioned.
+
+1. **Action/object pass (mandatory):** search the visible verb and object (typing/keyboard, click/tap, toggle, checkbox/tick, confirmation, notification, progress/status update, swipe, scroll, card/paper movement).
+2. **Source/material pass:** search the implied source and material (keyboard, touchscreen, switch, paper, glass, metal, digital UI, mechanism).
+3. **Acoustic pass:** compare attack, decay, texture, pitch, rhythm, intensity, and discrete/continuous character.
+4. **Timing pass (last):** compare duration, in/out points, sync frame, tail, transition role, and layering.
+
+**Hard rejection rule:** a clip that only fits the timing but represents the wrong action is rejected. Typing needs typing/keystroke texture, not a generic whoosh; a checkmark needs an appropriate tick/confirmation; a progress bar may use a restrained update cue or silence. Never force a sound onto a scene because a timeline slot exists.
 
 ## 3. Candidate comparison
-| Candidate | Exact filename | Auditioned? | Match type | Timing fit | Texture fit | Decision |
-|---|---|---:|---|---|---|---|
-| [candidate] | SFX_###.wav | yes/no | exact/close/approximate | [notes] | [notes] | use/reject |
+| Candidate / filename | Auditioned? | Action match | Source/material match | Acoustic character | Timing fit | Classification | Decision / reason |
+|---|---:|---|---|---|---|---|---|
+| SFX_###.wav | yes/no | exact/close/none | exact/close/none | [notes] | [notes] | exact_semantic_match / close_semantic_match / stylized_but_relevant / timing_only_mismatch / unrelated | use/reject + reason |
+
+Only exact_semantic_match, close_semantic_match, or stylized_but_relevant can be selected. Unheard candidates are unverified, not confirmed matches. Do not infer meaning from filename, duration, waveform, or technical groups.
 
 ## 4. Final placement
-| Video time | SFX file | In-point | Out-point | Gain / processing suggestion | Layering |
-|---|---|---|---|---|---|
+| Video time / frame | Visible action | SFX file | Why it matches this action | In/out point | Gain / processing | Layering purpose |
+|---|---|---|---|---|---|---|
+
+Prefer silence over an unrelated effect. Add layers only when each has a distinct purpose. Do not use one generic click for multiple UI states when the actions should sound different.
 
 ## 5. Fallback log
 Only after three deliberate passes in `prv_s` fail:

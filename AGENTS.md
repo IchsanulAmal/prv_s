@@ -36,18 +36,18 @@ This repository is the primary source of truth for the user's reusable sound-eff
 - Preserve the original WAV files.
 - When adding approved clips, check duplicates, assign the next available ID, and update the index, manifest, and combined preview. Keep the established WAV format where practical: mono, 48 kHz, 24-bit PCM.
 
-### Sound matching to video/motion
-1. Inspect the video or use the user's shot/action description when the video is unavailable.
-2. Break it into sound moments and note timing, action, intensity, duration, texture, and sound role.
-3. Search this repository first, using three distinct passes:
-   - literal action/object;
-   - acoustic character;
-   - edit role, timing, duration, and layering.
-4. Audition candidates when possible. If not, label them unverified; do not claim a confirmed match.
-5. Prefer a verified suitable local WAV. Explain filename, placement, and processing suggestions.
-6. Only after the three passes fail, check authorized alternative repositories and reputable external libraries.
-7. Record source, URL, license, commercial-use terms, and attribution for fallback assets.
-8. Never silently substitute an unrelated sound or claim sync verification without checking the video and audio together.
+### Sound matching to video/motion — semantic match is mandatory
+1. Inspect the video or use the user's shot/action description when the video is unavailable. Do not select SFX from timestamps alone.
+2. Build a visual cue sheet before searching. For every cue, record the exact visible action/object, implied physical or digital source, material, intensity, emotional tone, start/end frame, and whether the sound should be literal, UI-like, or stylized.
+3. Treat action/scene relevance as the primary gate and timing as a later technical gate. A clip that fits the duration but represents the wrong action is a reject, not an approximate match.
+4. Search this repository in four passes: (a) literal action/object in English and Indonesian; (b) implied source/material; (c) acoustic character such as attack, decay, texture, pitch, rhythm and intensity; (d) duration, sync frame, tail, transition role and layering. Timing is last and must never override a semantic mismatch.
+5. Audition every finalist. Confirm that the sound actually resembles the visible action and fits the scene. Do not infer semantics from filenames, duration, waveforms, or technical similarity groups. If audio cannot be heard, label it unverified and do not call it a match.
+6. Classify candidates as exact_semantic_match, close_semantic_match, stylized_but_relevant, timing_only_mismatch, or unrelated. Only the first three may proceed; timing_only_mismatch and unrelated are rejected.
+7. Examples: typing requires keyboard/typing/keystroke texture, not a generic whoosh; click/tap requires a discrete interface or physical click; checkbox/checkmark requires an appropriate tick/confirmation; a progress/status bar may need a restrained progress/update cue or no sound, not an arbitrary impact. Do not use one generic click for every different UI state if the actions should sound distinct.
+8. Prefer silence over an unrelated SFX. Use no sound when the scene does not benefit from one. Layer only when each layer has a distinct audible purpose; do not stack generic sounds to fake a match.
+9. After semantic approval, verify sync against the actual video/audio together. Explain the filename, what action it represents, why it fits, placement, gain and processing.
+10. Only after deliberate local semantic searches fail, check authorized alternatives. Record exact source, URL, license, commercial-use terms and attribution.
+11. Preserve original WAV masters; audition and edit working copies only. Never silently substitute an unrelated sound or claim sync verification without checking the video and audio together.
 
 ## Typography and font collection
 - Treat `FONT_INDEX.csv` and `FONT_LIBRARY_GUIDE.md` as the primary font discovery/reference sources for video titles, subtitles, captions, lower thirds, labels, UI overlays, and motion-graphic typography.
@@ -63,6 +63,12 @@ This repository is the primary source of truth for the user's reusable sound-eff
 - Prefer fonts with verified language coverage for the actual text, including Indonesian diacritics and any required non-Latin scripts.
 - For video/motion selection, consider genre, mood, brand character, audience, platform, screen size, reading distance, duration on screen, hierarchy, contrast, and animation behavior.
 - Recommend a coherent type system rather than isolated font names: display/title, body/caption, optional accent, weights, and fallback stack.
+- Establish one typography system per project before designing scenes. Default to one primary family with a deliberate weight range; add at most one secondary family only when it has a clearly separate role. A third family is exceptional and needs a documented reason.
+- Define a type-role map once: display/title, section heading, body, subtitle/caption, UI/data label, and optional accent. Assign exact family, weight, style, size scale, tracking, line-height, and fallback for each role; reuse those assignments across all scenes.
+- Do not pick a new font independently for each scene or switch families for decoration. Create variation through size, weight, layout, color, and motion before introducing another family.
+- Compare candidates using the same representative title, paragraph, numeric/UI label, and Indonesian text sample. Reject fonts that conflict with the visual tone, impair legibility, lack required glyphs/weights, or cannot be verified technically/licensing-wise.
+- A font can be a creative candidate while rights are Pending, but it must be labeled as such and cannot be represented as cleared. Metadata is not a font binary; verify the actual file, exact license, and rendering before claiming use.
+- Record the approved type system in the project brief. Any font-system change after preview requires a new preview and QC.
 - Check legibility at final output size and against the actual background. Do not claim a visual font rendering test unless one was performed.
 - For fallback fonts outside this repository, provide official source, license, and whether commercial use, embedding, and redistribution are allowed.
 - If no suitable font with verified rights exists, report the evidence gap, but still present relevant Pending fonts as clearly labeled creative candidates and include an appropriately licensed fallback when useful.

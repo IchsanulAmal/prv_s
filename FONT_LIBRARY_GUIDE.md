@@ -26,6 +26,31 @@ Current status: **REFERENCE_ACTIVE / PARTIALLY_LICENSE_VERIFIED / METADATA_INDEX
 8. If actual rendering cannot be tested, label the result as design guidance, not render-verified.
 9. State source, exact license, commercial-use, embedding, redistribution, modification, and attribution terms where available. Do not treat free download or third-party repository presence as proof of permission.
 
+## Coherent typography system for a complete video
+
+Do not choose a font independently for each scene. First establish a small, reusable type system for the entire project.
+
+1. **Define the visual voice:** identify genre, audience, brand personality, emotional tone, platform, aspect ratio, and visual direction. Typography must support the same art direction as the color palette, layout, and motion language.
+2. **Limit the families:** default to one primary family with a useful range of weights. Add one secondary family only when it performs a clearly different role. A third family is exceptional and requires a specific reason.
+3. **Create a role map before animation:**
+
+| Role | Family | Weight/style | Size/scale | Tracking/line-height | Use |
+|---|---|---|---|---|---|
+| Display/title | [primary or display family] | [fixed] | [scale] | [values] | Main hooks and titles |
+| Section heading | [same system] | [fixed] | [scale] | [values] | Scene headings |
+| Body/support | [primary family] | [fixed] | [scale] | [values] | Explanatory copy |
+| Subtitle/caption | [primary family] | [fixed] | [scale] | [values] | Spoken/support text |
+| UI/data label | [primary family] | [fixed] | [scale] | [values] | Small interface labels |
+| Accent | [secondary, optional] | [fixed] | [scale] | [values] | Rare, intentional emphasis |
+
+4. **Compare with identical specimens:** test each candidate using the same hook/title, short paragraph, numbers/currency, UI labels, and Indonesian text. Compare x-height, character width, numeral design, punctuation, weight availability, and legibility at actual output size.
+5. **Keep consistency across scenes:** use hierarchy, size, weight, color, position, tracking, and motion to create variation before introducing another family. Preserve the same role mapping, baseline behavior, and capitalization rules.
+6. **Use deliberate exceptions only:** a special font may appear for a diegetic object (such as text on a terminal or physical sign) only when the story requires it. Keep it contained and do not let it replace the core type system.
+7. **Check technical and legal availability:** verify the actual font binary, file integrity, exact style/weight, language/script coverage, renderer compatibility, and exact license permissions. Metadata-only entries are discovery references, not installable fonts.
+8. **Lock the system:** record the chosen families and role map in the project brief. If a family, weight strategy, or role changes after preview approval, regenerate the preview and repeat typography/layout QC.
+
+Reject a candidate if it looks attractive in isolation but conflicts with the visual voice, breaks consistency, lacks necessary glyphs/weights, harms readability, cannot load in the renderer, or has rights unsuitable for the intended use. Pending rights may be disclosed for creative planning, but must never be represented as cleared.
+
 ## Font licensing and redistribution
 
 - A free download is not proof of a free or open license.

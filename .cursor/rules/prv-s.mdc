@@ -10,3 +10,9 @@ Read `README.md` and `AGENTS.md` first. For SFX, consult `SFX_INDEX.csv`, `SFX_M
 For typography, consult `FONT_INDEX.csv`, `FONT_LIBRARY_GUIDE.md`, and `FONTS/README.md`. The MotionEditz archive is reference-only with unverified rights; its 126 font binaries are not stored in this repository and the font index is currently schema-only. Do not claim local availability, installation, commercial clearance, render testing, or redistribution permission without evidence.
 
 Search `prv_s` first, then other user-authorized repositories and authoritative official sources when no suitable or sufficiently verified asset exists. Report exact source and license terms. Do not assume free downloads grant rights. Preserve original assets and license notices. Make repository changes only when explicitly requested or approved. Public visibility does not grant reuse rights.
+
+
+## Semantic SFX matching
+Create a visual cue sheet. Match visible action/object first, source/material and acoustic character next, timing last. Reject timing-only matches. Typing needs keystrokes; clicks need click/tap; checkmarks need relevant tick/confirmation; progress/status bars need a restrained update cue or silence. Audition every finalist; unheard clips are unverified. Prefer silence to unrelated effects.
+## Consistent typography
+Define one type system for the whole project: one primary family with deliberate weights, at most one secondary family for a distinct role. Fix title, heading, body, subtitle/caption, and UI/data assignments and reuse across scenes. Do not change families decoratively scene by scene. Verify glyph coverage, actual binary, renderer load, and exact rights.
